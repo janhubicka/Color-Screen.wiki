@@ -1,5 +1,4 @@
-# Known collection
-## Matson (G. Eric and Edith) Photograph Collection
+# Matson (G. Eric and Edith) Photograph Collection
 
 Approximately 180 Finlay color negatives. Most photographs were taken during the trip to source of Nille in 1936. However there are also later photographs from Petra and Betlehem.
 Collection was digitized by the Library of Congress in a quality which allows digital color reconstruction. While the scans are not ideal, many of them leads to beautiful pictures.
