@@ -11,7 +11,7 @@ Additive color screen processes used panchromatic negative which was exposed thr
 ## What we can do?
 Our tool can bring back to life collection of negatives of such processes and reveal original color.
 In addition many of the positives now appears faded because the dyes used in manufacture of the viewing screens are not light stable.
-In such cases we can recover original color from the infrared scan of the slide which determines the original image recorded in the black and white transparency. With less precision one can also use RGB.
+In such cases we can recover original color from the infrared scan of the slide which determines the original image recorded in the black and white transparency. With less precision one can also use RGB scans.
 
  - [[TODO]]: What needs to be done before release
  - [[Supported Process]]: List of supported processes
