@@ -1,3 +1,5 @@
+# Yvette Borup's Paget plates from the first Asiatic Zoological Expedition 1916-1917
+ - [[Blog|https://www.amnh.org/research/research-library/library-news/paget-plate]]
 # Matson (G. Eric and Edith) Photograph Collection
 
 Approximately 180 Finlay color negatives. Most photographs were taken during the trip to source of Nille in 1936. However there are also later photographs from Petra and Betlehem.
