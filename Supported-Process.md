@@ -1,5 +1,5 @@
 # Supported processes
-We tested our tool with scans of following color processes.## # 
+We tested our tool with scans of following color processes. Adding new processes is relatively easy, however we need to get a good quality scans.
 ## Paget colour plates
 We tested negatives, positives scanned in RGB and positives scanned in infrared.
 ## Finlay colour plates
