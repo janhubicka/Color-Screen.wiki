@@ -6,6 +6,7 @@ Honza
  - prepare webpages
  - cleanup configure scripts
  - figure out how to produce binary package for Linux and Windows
+
 Linda
  - make GUI more practical for alignment
  - extend right panel by the new values
