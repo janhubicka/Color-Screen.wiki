@@ -14,6 +14,6 @@ In addition many of the positives now appears faded because the dyes used in man
 In such cases we can recover original color from the infrared scan of the slide which determines the original image recorded in the black and white transparency. With less precision one can also use RGB scans.
 
  - [[TODO]]: What needs to be done before release
- - [[Supported Process]]: List of supported processes
+ - [[Supported Processes]]: List of supported processes
  - [[ColorScreenGUI]]: Java based GUI
  - [[colorscreen]]: Library, command line utility and legacy GTK2 based GUI
