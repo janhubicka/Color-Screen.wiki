@@ -8,6 +8,8 @@ Additive color screen processes used panchromatic negative which was exposed thr
 
 Today some of photographs taken by such processes exist only as negatives while others as positives where the color screen has aged and shited in color. Since black and white negatives and transparencies are very stable, we can reconstruct original colors by aligning the viewing screen digitally.
 
+
  - [[TODO]]: What needs to be done before release
+ - [[Supported Process]]: List of 
  - [[ColorScreenGUI]]: Java based GUI
  - [[colorscreen]]: Library, command line utility and legacy GTK2 based GUI
