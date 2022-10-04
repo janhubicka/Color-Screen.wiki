@@ -10,3 +10,8 @@ Collection was digitized by the Library of Congress in a quality which allows di
 
  - [[Collection home page|https://www.loc.gov/collections/american-colony-in-jerusalem/about-this-collection/]]
  - [[Catalog|https://www.loc.gov/pictures/search/?q=finlay%20color&co=matpc]]
+
+# Frank Hurley's Paget plates
+
+ - [British Imperial Trans-Antarctic Expedition, 1914-1917 / Paget plates by Frank Hurley](https://collection.sl.nsw.gov.au/record/nmQd03Pn)
+ - [World War I: France, Belgium, Palestine, 1917-1918 / Paget plates photographed by Frank Hurley](https://collection.sl.nsw.gov.au/record/9qoQ5OL1)
