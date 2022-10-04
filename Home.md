@@ -15,5 +15,6 @@ In such cases we can recover original color from the infrared scan of the slide 
 
  - [[TODO]]: What needs to be done before release
  - [[Supported Processes]]: List of supported processes
+ - [[Collections]]: Known collections of additive color screen processes around the world
  - [[ColorScreenGUI]]: Java based GUI
  - [[colorscreen]]: Library, command line utility and legacy GTK2 based GUI
