@@ -10,6 +10,6 @@ Today some of photographs taken by such processes exist only as negatives while 
 
 
  - [[TODO]]: What needs to be done before release
- - [[Supported Process]]: List of 
+ - [[Supported Process]]: List of supported processes
  - [[ColorScreenGUI]]: Java based GUI
  - [[colorscreen]]: Library, command line utility and legacy GTK2 based GUI
