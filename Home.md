@@ -1,13 +1,17 @@
+# Color screen
 Color Screen is a collection of tools for working with scans of additive screen processes of early color photography.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/46065755/193907093-71e3fb54-d496-44f1-84c5-1ac128dfe212.jpg" ALT="Example">
 </p>
 
+## What is additive color screen process?
 Additive color screen processes used panchromatic negative which was exposed through a color screen filter pretty much same was as today CCD and CMOS chips use Bayer filter. The negative was then copied to (black and white) transparency which yield to color picture when viewed through the viewing screen filter. 
 
-Today some of photographs taken by such processes exist only as negatives while others as positives where the color screen has aged and shited in color. Since black and white negatives and transparencies are very stable, we can reconstruct original colors by aligning the viewing screen digitally.
-
+## What we can do?
+Our tool can bring back to life collection of negatives of such processes and reveal original color.
+In addition many of the positives now appears faded because the dyes used in manufacture of the viewing screens are not light stable.
+In such cases we can recover original color from the infrared scan of the slide which determines the original image recorded in the black and white transparency. With less precision one can also use RGB.
 
  - [[TODO]]: What needs to be done before release
  - [[Supported Process]]: List of supported processes
