@@ -1,4 +1,4 @@
-Collections of color photographs taken using additive color screen processes are quite hard to find.  Here we plan to keep list of those known.  If you know of additional collection, please write to Jan Hubicka <honza.hubicka@gmail.com>.
+Collections of color photographs taken using additive color screen processes (with an exception of collections of autochromes) are quite hard to find. we plan to maintain a list of such collections. If you know of additional ones, please write to Jan Hubicka <honza.hubicka@gmail.com>.
 # Yvette Borup's Paget plates from the first Asiatic Zoological Expedition 1916-1917
  - [[Blog|https://www.amnh.org/research/research-library/library-news/paget-plate]]
 # Matson (G. Eric and Edith) Photograph Collection
