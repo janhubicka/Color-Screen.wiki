@@ -9,8 +9,10 @@ We tested negatives, positives scanned in RGB and positives scanned in infrared.
 ## Finlay colour plates
 We tested negatives and positives scanned in RGB and positives scanned in infrared.
 # Processes with regular integrated viewing screen
+Making screen integral part of the emulsion allowed manufacturers to use more fine color patterns.
 ## Dufaycolor
 We tested reversal film digitized using Nikon Coolscan 9000ED at 4000DPI both in RGB and infrared.
 # Processes with stochastic integrated viewing screen
+Random screens are hardest to analyze and so far we only achieved partial success with these.
 ## Autochrome
 We tested positives scanned using Eversmart Select at 5480DPI.
