@@ -6,6 +6,9 @@ The fact that taking screens had match precisely the viewing screen forced manuf
 ## Paget colour plates
 We tested negatives, positives scanned in RGB and positives scanned in infrared.
 ## Finlay colour plates
+<P align="center">
+<IMG SRC="https://user-images.githubusercontent.com/46065755/193916597-06537c09-e161-4867-a118-dc44cb8f10bb.jpg">
+</P>
 We tested negatives and positives scanned in RGB and positives scanned in infrared.
 # Processes with regular integrated viewing screen
 Making screen integral part of the emulsion allowed manufacturers to use more fine color patterns.
