@@ -12,7 +12,7 @@ Additive color screen processes used panchromatic negative which was exposed thr
 ## What we aim for?
 Our tool can 
  - turn scans of negatives taken using additive color screen filters to color photographs with a high degree of accuracy.
- - recover original colors of transparencies made by this processes which faded or got misregistered. These transparencies sandwich black and white slide with a color screen. If digitized in infrared spectra one can obtain a scan of the slide (screens are transparent) and then re-add the screen digitally.
+ - recover original colors of transparencies which faded or got misregistered. These transparencies sandwich black and white slide with a color screen. If digitized in infrared spectra one can obtain a scan of the slide (screens are transparent) and then re-add the screen digitally.
  - additive color screen processes are hard to view on screen or reproduce. It is a common practice to digitize them in low resolution or somewhat out of focus to reduce unwanted artifacts caused by the color screen filter. We implement special demosaicing algorithms which understand the specific color screen used and produce smoother digital file without losing fine details of the image.
 
 ## Table of contents
