@@ -1,5 +1,4 @@
-We tested our tool with scans of following color processes. Adding new processes is relatively easy, however we need to get a good quality scans.
-
+We tested our tool with scans of following color processes. Adding new processes is relatively easy provided that scans are available.
 # Processes with regular removable viewing screen
 These processes are easiest to work with digitally. First because there are collections of negatives that can not be viewed in color otherwise. Because manual screen alignment was necessary, these processes have relatively large color patches (100um and bigger) which
 makes requirements for resolution of the scan pretty low.
