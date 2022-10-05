@@ -9,7 +9,10 @@ We tested negatives, positives scanned in RGB and positives scanned in infrared.
 
 ## Finlay colour plates
 <P align="center">
-<IMG SRC="https://user-images.githubusercontent.com/46065755/193916597-06537c09-e161-4867-a118-dc44cb8f10bb.jpg">
+<IMG SRC="https://user-images.githubusercontent.com/46065755/193916597-06537c09-e161-4867-a118-dc44cb8f10bb.jpg"><BR>
+Tanganyika. Arusha. Masai warriors with their gleaming spears at the wedding. Close up. Three quarter figures.
+Library of Congress Prints and Photographs Division, [[LC-DIG-matpc-00413|https://www.loc.gov/pictures/collection/matpc/item/2019691569/]].
+Digital color rendering based on Finlay color negative.
 </P>
 We tested negatives and positives scanned in RGB and positives scanned in infrared.
 
