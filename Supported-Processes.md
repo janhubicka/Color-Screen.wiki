@@ -1,6 +1,7 @@
 We tested our tool with scans of following color processes. Adding new processes is relatively easy provided that scans are available.
 # Processes with regular removable viewing screen
-These processes are easiest to work with digitally. First because there are collections of negatives that can not be viewed in color otherwise. Because manual screen alignment was necessary, these processes have relatively large color patches (100um and bigger) which
+These processes are easiest to work with. 
+Because manual screen alignment was necessary, these processes have relatively large color patches (100um and bigger) which
 makes requirements for resolution of the scan pretty low.
 The fact that taking screens had match precisely the viewing screen forced manufacturers for high precision while producing these. We also believe that dyes used to produce the screens were consistent between individual batches.
 
