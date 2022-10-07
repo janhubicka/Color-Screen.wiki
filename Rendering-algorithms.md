@@ -50,3 +50,8 @@
 <TR>
 
 </table>
+# Linearization
+This step takes the input file and produces linear image. In linear image the RGB or grayscale values are directly (mathematically) connected to the light intensity. This makes it possible to simulate the effect of light passing through emulasion and viewing filter.
+Ideally the input images should be already linear. Linear data are typically stored in RAW files and some programs makes possible to export it to 16bit TIFF file that is best suitable input for future processing.
+
+However if linear data are not available, gamma correction can be applied. This is controled by `gamma' in rendering parameters.
