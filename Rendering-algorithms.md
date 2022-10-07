@@ -8,7 +8,7 @@
 <tr>
  <Td valign=bottom align=center width="30%">Scan of original negative<BR>
     <IMG SRC="https://user-images.githubusercontent.com/46065755/194571834-13012c54-eed7-4044-8a85-6b735aeb7343.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="10%"></td>
- <td valign=bottom align=center width="30%">Scan of original transparency in infrared spectra<BR>
+ <td valign=bottom align=center width="30%">Infrared scan of original transparency<BR>
     <IMG SRC="https://user-images.githubusercontent.com/46065755/194571595-921513dd-4497-417b-930c-67d6c3df2955.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="10%"></td>
  <td valign=bottom align=center width="30%">RGB scan of original transparency<BR>
     <IMG SRC="https://user-images.githubusercontent.com/46065755/194571187-c51c632c-2705-4f76-a47f-ecb7eb451cd7.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="10%"></td>
