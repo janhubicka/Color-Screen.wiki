@@ -11,9 +11,9 @@
     <IMG SRC="https://user-images.githubusercontent.com/46065755/194571187-c51c632c-2705-4f76-a47f-ecb7eb451cd7.jpg"><BR>⇓</td>
 </tr>
 <tr>
- <Td align=center width="30%"><A HREF="#Linearization">Linearization</A> + <A HREF="#Inverting-negative-to-positive">inverting negative to positive</A><BR>⇘</td>
+ <Td align=center width="30%"><A HREF="#Linearization">Linearization</A> and <A HREF="#Inverting-negative-to-positive">inverting negative to positive</A><BR>⇘</td>
  <td align=center width="30%"><A HREF="#Linearization">Linearization</A><BR>⇓</td>
- <td align=center width="30%"><A HREF="#Linearization">Linearization</A> and channel mixing<BR>⇙</td>
+ <td align=center width="30%"><A HREF="#Linearization">Linearization</A> and <A HREF="#channel-mixing">channel mixing</A><BR>⇙</td>
 </tr>
 
 <TR>
@@ -61,3 +61,6 @@ commonly digital images are stored with gamma 2.2. Additionally `gray_range` par
 ## Inverting negative to positive
 If the original image is a negative, then we first need to simulate process of contact-copying negative to a transparency. This involves simulating sensitivity curve of the black and white emulsion used. At the moment this step is not implemented in a satisfactory way and we rely on other tools (such as vuescan) to do this job for us.  We yet need to understand how typical sensitivy curves were and what kind of user-interface we want to implement here.
 Ideally we should do this based on scans of existing negative-transparency pairs.
+
+## Channel mixing
+When only RGB scan of a color transparency is available, it is possible to estimate the original black and white transparency by mixing RGB channels to grayscale with a certain weights.  These weights are given by 'mix_weights' and needs to be deterined for each color screen and each scanner separately. This is not as precise as having a scan of original negative or infrared scan of the transparency but still can yield good results especially if the original is very faded. Many originals was projected and original dyes may be almost transparent in blue color.
