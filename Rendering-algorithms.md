@@ -21,7 +21,7 @@
  <TD align=center colspan=3>Viewing screen registration<BR>⇓</TD>
 </TR>
 <TR>
- <TD align=center colspan=3>RGB image with regular screen<BR>⇓</TD>
+ <TD align=center colspan=3>RGB image with viewing screen<BR>⇓</TD>
 </TR>
 <TR>
  <TD align=center colspan=3>Data collection and bicubic interpolation<BR>⇓</TD>
@@ -35,11 +35,10 @@
 <TR>
  <TD align=center colspan=3>RGB image image<BR>⇓</TD>
 <TR>
-<TR>
  <TD align=center colspan=3>Simulating spectras of original colors<BR>⇓</TD>
+</TR>
 <TR>
-<TR>
- <TD align=center colspan=3>RGB image image<BR>⇓</TD>
+ <TD align=center colspan=3>Digital color rendering<BR>⇓</TD>
 <TR>
 
 </table>
