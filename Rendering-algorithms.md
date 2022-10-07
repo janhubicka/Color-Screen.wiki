@@ -68,6 +68,10 @@ Basic invertion to negative may be done by setting `gray_range` in a way minimal
 When only RGB scan of a color transparency is available, it is possible to estimate the original black and white transparency by mixing RGB channels to grayscale with a certain weights.  These weights are given by `mix_weights` and needs to be deterined for each color screen and each scanner separately. This is not as precise as having a scan of original negative or infrared scan of the transparency but still can yield good results especially if the original is very faded. Dyes in some originals, which were projected, are so faded that they appear almost transparent in blue channel which makes this conversion easy. However the better original viewing screen is, the harder is to get reasonable output form this step.
 
 ## Viewing screen registration
+<P ALIGN="center">
+<IMG SRC="https://user-images.githubusercontent.com/46065755/194653305-a7e2ae76-4177-4325-bdb6-067716b113c1.svg" width="40%">
+</P>
+
 In this step the coordinate system of viewing screen is mapped to the cooridnate syste of the scan.  This is done by several parameters:
  - `screen_shift x y` specifies that coordinate (0,0) of the screen correspond to (x,y) in the scan.
  - `coordinate_x xx xy` is the x coordinate vector of the basis of linear transformation. Coordinate (1,0) of the screen correspond to (x+xx,y+xy) in the scan.
