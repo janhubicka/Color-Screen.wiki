@@ -1,12 +1,14 @@
 
 # Basic rendering pipeline for regular screens
 
-
 <table align=center>
 <tr>
- <Td align=center width="30%">Scan of original negative<BR>⇓</td>
- <td align=center width="30%">Infrared scan of original transparency<BR>⇓</td>
- <td align=center width="30%">RGB scan of original transparency<BR>⇓</td>
+ <Td valign=bottom align=center width="30%">Scan of original negative<BR>
+    <IMG SRC="https://user-images.githubusercontent.com/46065755/194571834-13012c54-eed7-4044-8a85-6b735aeb7343.jpg"><BR>⇓</td>
+ <td valign=bottom align=center width="30%">Scan of original transparency in infrared spectra<BR>
+    <IMG SRC="https://user-images.githubusercontent.com/46065755/194571595-921513dd-4497-417b-930c-67d6c3df2955.jpg"><BR>⇓</td>
+ <td valign=bottom align=center width="30%">RGB scan of original transparency<BR>
+    <IMG SRC="https://user-images.githubusercontent.com/46065755/194571187-c51c632c-2705-4f76-a47f-ecb7eb451cd7.jpg"><BR>⇓</td>
 </tr>
 <tr>
  <Td align=center width="30%">Linearization + invertion to positive<BR>⇘</td>
@@ -15,7 +17,7 @@
 </tr>
 
 <TR>
- <TD align=center colspan=3>Linear grayscale transparency<BR>⇓</TD>
+ <TD align=center colspan=3>Linear grayscale transparency<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194571595-921513dd-4497-417b-930c-67d6c3df2955.jpg"><BR>⇓</TD>
 </TR>
 <TR>
  <TD align=center colspan=3>Viewing screen registration<BR>⇓</TD>
@@ -24,7 +26,13 @@
  <TD align=center colspan=3>RGB image with viewing screen<BR>⇓</TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Data collection and bicubic interpolation<BR>⇓</TD>
+ <TD align=center colspan=3>Determining luminosity of each color patch<BR>⇓</TD>
+</TR>
+<TR>
+ <TD align=center colspan=3>Mosaiced RGB image (similar to RAW from digital camera)<BR>⇓</TD>
+</TR>
+<TR>
+ <TD align=center colspan=3>Demosaicing using bicubic interpolation<BR>⇓</TD>
 </TR>
 <TR>
  <TD align=center colspan=3>Smooth RGB image<BR>⇓</TD>
