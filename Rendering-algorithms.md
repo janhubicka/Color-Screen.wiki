@@ -2,7 +2,7 @@
 
 
 
-# Basic rendering pipeline for regular screens
+# Rendering pipeline for processes with regular screens
 
 <table align=center>
 <tr>
