@@ -57,3 +57,7 @@ Ideally the input images should be already linear. Linear data are typically sto
 
 However if linear data are not available, gamma correction can be applied. This is controlled by `gamma` in rendering parameters since most
 commonly digital images are stored with gamma 2.2. Additionally `gray_range` parameter can be used to compress or extend specified range of input values. This makes it possible to compensate for some "damage" common scanning or RAW image processing programs do while attempting to improve the scan.
+
+## Inverting negative to positive
+If the original image is a negative, then we first need to simulate process of contact-copying negative to a transparency. This involves simulating sensitivity curve of the black and white emulsion used. At the moment this step is not implemented in a satisfactory way and we rely on other tools (such as vuescan) to do this job for us.  We yet need to understand how typical sensitivy curves were and what kind of user-interface we want to implement here.
+Ideally we should do this based on scans of existing negative-transparency pairs.
