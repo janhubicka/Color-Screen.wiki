@@ -1,6 +1,6 @@
 
 # Basic rendering pipeline for regular screens
-![20220707_Flowers_NarrowBand_IR_detail-realistic]()
+
 
 
 <table align=center>
@@ -37,18 +37,18 @@
  <TD align=center colspan=3>Demosaicing using bicubic interpolation<BR>⇓</TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Smooth RGB image<BR>⇓</TD>
+ <TD align=center colspan=3>Smooth low-resolution RGB image<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194587043-ac839a81-8986-483e-97ff-8449fe76b1bc.png"><BR>⇓</TD>
 </TR>
 <TR>
  <TD align=center colspan=3>Combining predicted and original data<BR>⇓</TD>
 </TR>
 <TR>
- <TD align=center colspan=3>RGB image image<BR>⇓</TD>
+ <TD align=center colspan=3>RGB image image<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194589003-13fbedb4-a62e-46de-bd84-680edfae986e.jpg"><BR>⇓</TD>
 <TR>
  <TD align=center colspan=3>Simulating spectras of original colors<BR>⇓</TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Digital color rendering<BR>⇓</TD>
+ <TD align=center colspan=3>Digital color rendering<BR><IMG WIDTH="60%" SRC="https://user-images.githubusercontent.com/46065755/194589003-13fbedb4-a62e-46de-bd84-680edfae986e.jpg"></TD>
 <TR>
 
 </table>
