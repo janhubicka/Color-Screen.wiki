@@ -11,7 +11,7 @@
     <IMG SRC="https://user-images.githubusercontent.com/46065755/194571187-c51c632c-2705-4f76-a47f-ecb7eb451cd7.jpg"><BR>⇓</td>
 </tr>
 <tr>
- <Td align=center width="30%"><A HREF="#Linearization">Linearization</A> + invertion to positive<BR>⇘</td>
+ <Td align=center width="30%"><A HREF="#Linearization">Linearization</A> + inverting positive to negative<BR>⇘</td>
  <td align=center width="30%"><A HREF="#Linearization">Linearization</A><BR>⇓</td>
  <td align=center width="30%"><A HREF="#Linearization">Linearization</A> and channel mixing<BR>⇙</td>
 </tr>
