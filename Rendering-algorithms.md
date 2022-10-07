@@ -1,49 +1,52 @@
 
+
+
+
 # Basic rendering pipeline for regular screens
 
 <table align=center>
 <tr>
  <Td valign=bottom align=center width="30%">Scan of original negative<BR>
-    <IMG SRC="https://user-images.githubusercontent.com/46065755/194571834-13012c54-eed7-4044-8a85-6b735aeb7343.jpg"><BR>⇓</td>
+    <IMG SRC="https://user-images.githubusercontent.com/46065755/194571834-13012c54-eed7-4044-8a85-6b735aeb7343.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="10%"></td>
  <td valign=bottom align=center width="30%">Scan of original transparency in infrared spectra<BR>
-    <IMG SRC="https://user-images.githubusercontent.com/46065755/194571595-921513dd-4497-417b-930c-67d6c3df2955.jpg"><BR>⇓</td>
+    <IMG SRC="https://user-images.githubusercontent.com/46065755/194571595-921513dd-4497-417b-930c-67d6c3df2955.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="10%"></td>
  <td valign=bottom align=center width="30%">RGB scan of original transparency<BR>
-    <IMG SRC="https://user-images.githubusercontent.com/46065755/194571187-c51c632c-2705-4f76-a47f-ecb7eb451cd7.jpg"><BR>⇓</td>
+    <IMG SRC="https://user-images.githubusercontent.com/46065755/194571187-c51c632c-2705-4f76-a47f-ecb7eb451cd7.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="10%"></td>
 </tr>
 <tr>
- <Td align=center width="30%"><A HREF="#Linearization">Linearization</A> and <A HREF="#Inverting-negative-to-positive">inverting negative to positive</A><BR>⇘</td>
- <td align=center width="30%"><A HREF="#Linearization">Linearization</A><BR>⇓</td>
- <td align=center width="30%"><A HREF="#Linearization">Linearization</A> and <A HREF="#channel-mixing">channel mixing</A><BR>⇙</td>
+ <Td align=center width="30%"><A HREF="#Linearization">Linearization</A> and <A HREF="#Inverting-negative-to-positive">inverting negative to positive</A><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675074-abed2a47-65c4-43ce-bf9d-1fd5b749b9b0.svg" ALT="⇘" WIDTH="12%"></td>
+ <td align=center width="30%"><A HREF="#Linearization">Linearization</A><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="10%"></td>
+ <td align=center width="30%"><A HREF="#Linearization">Linearization</A> and <A HREF="#channel-mixing">channel mixing</A><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675073-ac66e5a6-f37b-4438-8fad-7fc876cd15dc.svg" ALT="⇙" WIDTH="12%"></td>
 </tr>
 
 <TR>
- <TD align=center colspan=3>Linear grayscale transparency<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194571595-921513dd-4497-417b-930c-67d6c3df2955.jpg"><BR>⇓</TD>
+ <TD align=center colspan=3>Linear grayscale transparency<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194571595-921513dd-4497-417b-930c-67d6c3df2955.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3><A HREF="#viewing-screen-registration">Viewing screen registration</A><BR><IMG WIDTH="20%" SRC="https://user-images.githubusercontent.com/46065755/194575671-9b00f17e-02ce-4fc6-b249-3fd9f7b7a640.png"><BR>⇓</TD>
+ <TD align=center colspan=3><A HREF="#viewing-screen-registration">Viewing screen registration</A><BR><IMG WIDTH="20%" SRC="https://user-images.githubusercontent.com/46065755/194575671-9b00f17e-02ce-4fc6-b249-3fd9f7b7a640.png"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>RGB image with viewing screen<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194576567-97210db7-4f5b-4a22-b10b-3fa3e233b364.jpg"><BR>⇓</TD>
+ <TD align=center colspan=3>RGB image with viewing screen<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194576567-97210db7-4f5b-4a22-b10b-3fa3e233b364.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Determining luminosity of each color patch<BR>⇓</TD>
+ <TD align=center colspan=3>Determining luminosity of each color patch<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Blocky RGB image (similar to RAW from digital camera)<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194647247-320cdb69-59fa-476e-85e4-f9247f318def.jpg"><BR>⇓</TD>
+ <TD align=center colspan=3>Blocky RGB image (similar to RAW from digital camera)<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194647247-320cdb69-59fa-476e-85e4-f9247f318def.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Demosaicing using bicubic interpolation<BR>⇓</TD>
+ <TD align=center colspan=3>Demosaicing using bicubic interpolation<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Smooth low-resolution RGB image<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194587043-ac839a81-8986-483e-97ff-8449fe76b1bc.png"><BR>⇓</TD>
+ <TD align=center colspan=3>Smooth low-resolution RGB image<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194587043-ac839a81-8986-483e-97ff-8449fe76b1bc.png"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Combining predicted and original data<BR>⇓</TD>
+ <TD align=center colspan=3>Combining predicted and original data<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>RGB image image<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194589003-13fbedb4-a62e-46de-bd84-680edfae986e.jpg"><BR>⇓</TD>
+ <TD align=center colspan=3>RGB image image<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194589003-13fbedb4-a62e-46de-bd84-680edfae986e.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 <TR>
- <TD align=center colspan=3>Simulating spectras of original colors<BR>⇓</TD>
+ <TD align=center colspan=3>Simulating spectra of original colors<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
  <TD align=center colspan=3>Digital color rendering<BR><IMG WIDTH="60%" SRC="https://user-images.githubusercontent.com/46065755/194589003-13fbedb4-a62e-46de-bd84-680edfae986e.jpg"></TD>
@@ -69,7 +72,7 @@ When only RGB scan of a color transparency is available, it is possible to estim
 
 ## Viewing screen registration
 <P ALIGN="center">
-<IMG SRC="https://user-images.githubusercontent.com/46065755/194653305-a7e2ae76-4177-4325-bdb6-067716b113c1.svg" width="40%">
+<IMG SRC="https://user-images.githubusercontent.com/46065755/194653305-a7e2ae76-4177-4325-bdb6-067716b113c1.svg" width="30%"><BR>
 Screen-coordinates of Paget or Finlay screen.
 </P>
 
