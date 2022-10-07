@@ -20,7 +20,7 @@
  <TD align=center colspan=3>Linear grayscale transparency<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194571595-921513dd-4497-417b-930c-67d6c3df2955.jpg"><BR>⇓</TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Viewing screen registration<BR><IMG WIDTH="20%" SRC="https://user-images.githubusercontent.com/46065755/194575671-9b00f17e-02ce-4fc6-b249-3fd9f7b7a640.png"><BR>⇓</TD>
+ <TD align=center colspan=3><A HREF="#viewing-screen-registration">Viewing screen registration</A><BR><IMG WIDTH="20%" SRC="https://user-images.githubusercontent.com/46065755/194575671-9b00f17e-02ce-4fc6-b249-3fd9f7b7a640.png"><BR>⇓</TD>
 </TR>
 <TR>
  <TD align=center colspan=3>RGB image with viewing screen<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194576567-97210db7-4f5b-4a22-b10b-3fa3e233b364.jpg"><BR>⇓</TD>
