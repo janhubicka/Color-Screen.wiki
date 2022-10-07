@@ -7,7 +7,7 @@
  - cleanup configure scripts
  - figure out how to produce binary package for Linux and Windows
 
-L# inda
+# Linda
  - make GUI more practical for alignment
  - extend right panel by the new values
  - add support for screen detection
