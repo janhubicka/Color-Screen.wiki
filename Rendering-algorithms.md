@@ -26,27 +26,27 @@
  <TD align=center colspan=3><A HREF="#viewing-screen-registration">Viewing screen registration</A><BR><IMG WIDTH="20%" SRC="https://user-images.githubusercontent.com/46065755/194575671-9b00f17e-02ce-4fc6-b249-3fd9f7b7a640.png"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>RGB image with viewing screen<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194576567-97210db7-4f5b-4a22-b10b-3fa3e233b364.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
+ <TD align=center colspan=3>linear RGB image with viewing screen<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194576567-97210db7-4f5b-4a22-b10b-3fa3e233b364.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Determining luminosity of each color patch<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
+ <TD align=center colspan=3>Determining luminosity of each color patch (optional)<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Blocky RGB image (similar to RAW from digital camera)<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194647247-320cdb69-59fa-476e-85e4-f9247f318def.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
+ <TD align=center colspan=3>Blocky linear RGB image (similar to RAW from digital camera)<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194647247-320cdb69-59fa-476e-85e4-f9247f318def.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Demosaicing using bicubic interpolation<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
+ <TD align=center colspan=3>Demosaicing using bicubic interpolation (optional)<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Smooth low-resolution RGB image<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194587043-ac839a81-8986-483e-97ff-8449fe76b1bc.png"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
+ <TD align=center colspan=3>Smooth but unsharp linear RGB image<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194587043-ac839a81-8986-483e-97ff-8449fe76b1bc.png"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Combining predicted and original data<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
+ <TD align=center colspan=3>Combining predicted and original data (optional)<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>RGB image image<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194589003-13fbedb4-a62e-46de-bd84-680edfae986e.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
+ <TD align=center colspan=3>linear RGB image<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194589003-13fbedb4-a62e-46de-bd84-680edfae986e.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 <TR>
- <TD align=center colspan=3>Simulating spectra of original colors<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
+ <TD align=center colspan=3>Simulation dyes of viewing screen and conversion to output color profile<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
  <TD align=center colspan=3>Digital color rendering<BR><IMG WIDTH="60%" SRC="https://user-images.githubusercontent.com/46065755/194589003-13fbedb4-a62e-46de-bd84-680edfae986e.jpg"></TD>
