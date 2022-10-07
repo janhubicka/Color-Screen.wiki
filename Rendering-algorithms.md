@@ -65,4 +65,13 @@ Ideally we should do this based on scans of existing negative-transparency pairs
 Basic invertion to negative may be done by setting `gray_range` in a way minimal value is greater than maximal.
 
 ## Channel mixing
-When only RGB scan of a color transparency is available, it is possible to estimate the original black and white transparency by mixing RGB channels to grayscale with a certain weights.  These weights are given by `mix_weights` and needs to be deterined for each color screen and each scanner separately. This is not as precise as having a scan of original negative or infrared scan of the transparency but still can yield good results especially if the original is very faded. Many originals was projected and original dyes may be almost transparent in blue color.
+When only RGB scan of a color transparency is available, it is possible to estimate the original black and white transparency by mixing RGB channels to grayscale with a certain weights.  These weights are given by `mix_weights` and needs to be deterined for each color screen and each scanner separately. This is not as precise as having a scan of original negative or infrared scan of the transparency but still can yield good results especially if the original is very faded. Dyes in some originals, which were projected, are so faded that they appear almost transparent in blue channel which makes this conversion easy. However the better original viewing screen is, the harder is to get reasonable output form this step.
+
+## Viewing screen registration
+In this step the coordinate system of viewing screen is mapped to the cooridnate syste of the scan.  This is done by several parameters:
+ - `screen_shift x y` specifies that coordinate (0,0) of the screen correspond to (x,y) in the scan.
+ - `coordinate_x xx xy` is the x coordinate vector of the basis of linear transformation. Coordinate (1,0) of the screen correspond to (x+xx,y+xy) in the scan.
+ - `coordinate_y yx yy` is the y coordinate vector of the basis of linear transformation. Coordinate (0,1) of the screen correspond to the coordinate (x+yx,y+yy) in the scan.
+ - `tilt_x txx txy` specifies tilt of the scanned image in the horizontal scan-axis.
+ - `tilt_y tyx tyy` specifies tild of the scanned image in the vertical scan-axis. For scanners with fixed lens this should always be same as `tilt_x`. However for scanners with moving lens only one of `tilt_x` and `tilt_y` should be non-zero and it should correspond to the axis in which the sensor is fixed.
+ - `k1 p` specifies the lens correction parameter for the Brown-Conrady lens distortion model. Other parameters are not implemented (yet?) since it seems that quality macro lenses suitable for digitization of additive color screen processes typically have relatively mild (but sometimes still important) geometric distortions.
