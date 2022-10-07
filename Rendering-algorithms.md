@@ -11,9 +11,9 @@
     <IMG SRC="https://user-images.githubusercontent.com/46065755/194571187-c51c632c-2705-4f76-a47f-ecb7eb451cd7.jpg"><BR>⇓</td>
 </tr>
 <tr>
- <Td align=center width="30%">Linearization + invertion to positive<BR>⇘</td>
- <td align=center width="30%">Linearization<BR>⇓</td>
- <td align=center width="30%">Linearization and channel mixing<BR>⇙</td>
+ <Td align=center width="30%"><A HREF="#Linearization">Linearization</A> + invertion to positive<BR>⇘</td>
+ <td align=center width="30%"><A HREF="#Linearization">Linearization</A><BR>⇓</td>
+ <td align=center width="30%"><A HREF="#Linearization">Linearization</A> and channel mixing<BR>⇙</td>
 </tr>
 
 <TR>
@@ -50,8 +50,10 @@
 <TR>
 
 </table>
-# Linearization
+
+## Linearization
 This step takes the input file and produces linear image. In linear image the RGB or grayscale values are directly (mathematically) connected to the light intensity. This makes it possible to simulate the effect of light passing through emulasion and viewing filter.
 Ideally the input images should be already linear. Linear data are typically stored in RAW files and some programs makes possible to export it to 16bit TIFF file that is best suitable input for future processing.
 
-However if linear data are not available, gamma correction can be applied. This is controled by `gamma' in rendering parameters.
+However if linear data are not available, gamma correction can be applied. This is controled by `gamma' in rendering parameters since most
+commonly digital images are stored with gamma 2.2.
