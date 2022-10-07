@@ -1,5 +1,6 @@
 
 # Basic rendering pipeline for regular screens
+![image]()
 
 <table align=center>
 <tr>
@@ -20,7 +21,7 @@
  <TD align=center colspan=3>Linear grayscale transparency<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194571595-921513dd-4497-417b-930c-67d6c3df2955.jpg"><BR>⇓</TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Viewing screen registration<BR>⇓</TD>
+ <TD align=center colspan=3>Viewing screen registration<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194575671-9b00f17e-02ce-4fc6-b249-3fd9f7b7a640.png"><BR>⇓</TD>
 </TR>
 <TR>
  <TD align=center colspan=3>RGB image with viewing screen<BR>⇓</TD>
