@@ -9,7 +9,7 @@
  <td align=center width="30%">RGB scan of original transparency<BR>⇓</td>
 </tr>
 <tr>
- <Td align=center width="30%">Linearizatoin + invertion to positive<BR>⇘</td>
+ <Td align=center width="30%">Linearization + invertion to positive<BR>⇘</td>
  <td align=center width="30%">Linearization<BR>⇓</td>
  <td align=center width="30%">Linearization and channel mixing<BR>⇙</td>
 </tr>
@@ -35,4 +35,11 @@
 <TR>
  <TD align=center colspan=3>RGB image image<BR>⇓</TD>
 <TR>
+<TR>
+ <TD align=center colspan=3>Simulating spectras of original colors<BR>⇓</TD>
+<TR>
+<TR>
+ <TD align=center colspan=3>RGB image image<BR>⇓</TD>
+<TR>
+
 </table>
