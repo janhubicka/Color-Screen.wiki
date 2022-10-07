@@ -1,8 +1,6 @@
 
 # Basic rendering pipeline for regular screens
 
-
-
 <table align=center>
 <tr>
  <Td valign=bottom align=center width="30%">Scan of original negative<BR>
@@ -31,7 +29,7 @@
  <TD align=center colspan=3>Determining luminosity of each color patch<BR>⇓</TD>
 </TR>
 <TR>
- <TD align=center colspan=3>Mosaiced RGB image (similar to RAW from digital camera)<BR>⇓</TD>
+ <TD align=center colspan=3>Blocky RGB image (similar to RAW from digital camera)<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194647247-320cdb69-59fa-476e-85e4-f9247f318def.jpg"><BR>⇓</TD>
 </TR>
 <TR>
  <TD align=center colspan=3>Demosaicing using bicubic interpolation<BR>⇓</TD>
