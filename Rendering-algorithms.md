@@ -108,3 +108,11 @@ Since scans nor viewing screens are perfectly sharp, parameter `screen_blur_radi
 
 ### Future plans
 For later algorithms it is very desirable to make screen blurring to match the blur caused by the combination of photographic emulsion and scanner, so it precisely match the blur of original viewing screen. Instead of simple `screen_blur_radius` we may implement bluring based on fourier transformation that takes an MTF curve of the system as parameter.
+
+## Determining luminosity of each color patch
+
+### Precise data collection
+This step is done by considering every pixel of the given color patch and computing weighted average where weights are given by screen blurring. Only pixels where given channel exceeds `collection_threshold` parameter are considered to be part of the patch.
+
+### Fast data collection
+Center of every color patch is identified and the luminosity is given using the bicubic interpolation. This is useful especially for very low resolution scans where there are too few pixels corresponding to a given patch.
