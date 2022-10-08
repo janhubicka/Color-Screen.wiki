@@ -26,7 +26,7 @@
  <TD align=center colspan=3><A HREF="#viewing-screen-registration">Viewing screen registration</A><BR><IMG WIDTH="20%" SRC="https://user-images.githubusercontent.com/46065755/194575671-9b00f17e-02ce-4fc6-b249-3fd9f7b7a640.png"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>linear RGB image with viewing screen<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194576567-97210db7-4f5b-4a22-b10b-3fa3e233b364.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
+ <TD align=center colspan=3>linear RGB image with viewing screen<BR>(see <A HREF="#viewing-screen-supereposition">viewing screen superposition</A>)<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194576567-97210db7-4f5b-4a22-b10b-3fa3e233b364.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
  <TD align=center colspan=3>Determining luminosity of each color patch (optional)<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
@@ -87,7 +87,7 @@ In this step the screen-coordinates is mapped to the scan-coordinates.  This is 
 - Lens distortion correction
    - `k1 p` specifies the lens correction parameter for the Brown-Conrady lens distortion model. Other parameters are not implemented (yet?) since it seems that quality macro lenses suitable for digitization of additive color screen processes typically have relatively mild (but sometimes still important) geometric distortions.
 
-## Viewing screen simulation
+## Viewing screen superposition
 
 Once mapping of viewing screen and scan coordinates is made, it is possible to simulate the superposition of viewing screen and transparency.
 This means that for every pixel of the input image the color of viewing screen is determined in RGB values that represents intensities of each color dye and these RGB values are multiplied by the luminosity of the pixel.
