@@ -77,9 +77,12 @@ Screen-coordinates of Paget or Finlay screen.
 </P>
 
 In this step the screen-coordinates is mapped to the scan-coordinates.  This is done by several parameters:
- - `screen_shift x y` specifies that screen-coordinate (0,0) is (x,y) scan-coordinate.
- - `coordinate_x xx xy` is the x coordinate vector of the basis of linear transformation. Screen-coordinate (1,0) maps to (x+xx,y+xy) scan-coordinate.
- - `coordinate_y yx yy` is the y coordinate vector of the basis of linear transformation. Screen-coordinate (0,1) maps to the coordinate (x+yx,y+yy) scan-coordinate.
- - `tilt_x txx txy` specifies tilt of the scanned image in the horizontal scan-axis. The rotation is in degrees if the image was scanned screen-distance 1 of the surface of image (thus not very meaningul)
- - `tilt_y tyx tyy` specifies tild of the scanned image in the vertical scan-axis. For scanners with fixed lens this should always be same as `tilt_x`. However for scanners with moving lens only one of `tilt_x` and `tilt_y` should be non-zero and it should correspond to the axis in which the sensor is fixed.
- - `k1 p` specifies the lens correction parameter for the Brown-Conrady lens distortion model. Other parameters are not implemented (yet?) since it seems that quality macro lenses suitable for digitization of additive color screen processes typically have relatively mild (but sometimes still important) geometric distortions.
+- Affine transformation
+   - `screen_shift x y` specifies that screen-coordinate (0,0) is (x,y) scan-coordinate.
+   - `coordinate_x xx xy` is the x coordinate vector of the basis of linear transformation. Screen-coordinate (1,0) maps to (x+xx,y+xy) scan-coordinate.
+   - `coordinate_y yx yy` is the y coordinate vector of the basis of linear transformation. Screen-coordinate (0,1) maps to the coordinate (x+yx,y+yy) scan-coordinate.
+- Perspective correction
+   - `tilt_x txx txy` specifies tilt of the scanned image in the horizontal scan-axis. The rotation is in degrees if the image was scanned screen-distance 1 of the surface of image (thus not very meaningul)
+   - `tilt_y tyx tyy` specifies tild of the scanned image in the vertical scan-axis. For scanners with fixed lens this should always be same as `tilt_x`. However for scanners with moving lens only one of `tilt_x` and `tilt_y` should be non-zero and it should correspond to the axis in which the sensor is fixed.
+- Lens distortion correction
+   - `k1 p` specifies the lens correction parameter for the Brown-Conrady lens distortion model. Other parameters are not implemented (yet?) since it seems that quality macro lenses suitable for digitization of additive color screen processes typically have relatively mild (but sometimes still important) geometric distortions.
