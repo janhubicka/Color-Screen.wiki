@@ -61,11 +61,19 @@ Ideally the input images should be already linear. Linear data are typically sto
 However if linear data are not available, gamma correction can be applied. This is controlled by `gamma` in rendering parameters since most
 commonly digital images are stored with gamma 2.2. Additionally `gray_range` parameter can be used to compress or extend specified range of input values. This makes it possible to compensate for some "damage" common scanning or RAW image processing programs do while attempting to improve the scan.
 
+### Future plans
+The fact that most museums does not preserve raw data and master tiff files has been already digitally altered (converted to sRGB or sGray color space, sharpened and level adjusted) presents important problem. We may add more controls making linearization more precise, but once such transformations has been done reverting them includes a lot of guesswork.
+
+Even common raw data are not perfectly linear, since CMOS and CCD sensors have response curve that is linear only in certain area. Some raw processing software offers more precise linearization that takes in to account the fact that response is non-linear in the saturation area. Since additive color processes can get contrasty, we should implement this logic, too. Further research is necessary and this will likely lead to a need to calibrate common sensors used in scanners and cameras.
+
 ## Inverting negative to positive
-If the original image is a negative, then we first need to simulate process of contact-copying negative to a transparency. This involves simulating sensitivity curve of the black and white emulsion used. At the moment this step is not implemented in a satisfactory way and we rely on other tools (such as vuescan) to do this job for us.  We yet need to understand how typical sensitivy curves were and what kind of user-interface we want to implement here.
+If the original image is a negative, then we first need to simulate process of contact-copying negative to a transparency. Basic invertion to negative may be done by setting `gray_range` in a way minimal value is greater than maximal.
+
+### Future plans
+This involves simulating sensitivity curve of the black and white emulsion used. At the moment this step is not implemented in a satisfactory way and we rely on other tools (such as vuescan) to do this job for us.  We yet need to understand how typical sensitivity curves were and what kind of user-interface we want to implement here.
 Ideally we should do this based on scans of existing negative-transparency pairs.
 
-Basic invertion to negative may be done by setting `gray_range` in a way minimal value is greater than maximal.
+
 
 ## Channel mixing
 When only RGB scan of a color transparency is available, it is possible to estimate the original black and white transparency by mixing RGB channels to grayscale with a certain weights.  These weights are given by `mix_weights` and needs to be deterined for each color screen and each scanner separately. This is not as precise as having a scan of original negative or infrared scan of the transparency but still can yield good results especially if the original is very faded. Dyes in some originals, which were projected, are so faded that they appear almost transparent in blue channel which makes this conversion easy. However the better original viewing screen is, the harder is to get reasonable output form this step.
