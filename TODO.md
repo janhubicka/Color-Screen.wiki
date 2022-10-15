@@ -7,20 +7,22 @@
    It would be nice to add move button for draging the screen around
  - We miss interface for many new parameters and the screen detection
  - Save dialog should not offer detect variants for black and white scans (it will crash during rendering)
+ 
 ## Important but not needed for roundtable
  - Exceptions from save dialog are ignored
 ## Minor
  - Save dialog could be more similar to gimp or photoshop. First open file selector and once file is chosen open dialog with individual settings. The progress bar could close once saving is done
  - Hotkeys for the basic controls on the top should be visible somehow
 
-# Honza
+# Other TODOS
+## Honza
  - make colorscreen utility to display useful help
  - extend colorscreen utility by parameter to reduce out file resolution
  - prepare webpages
  - cleanup configure scripts
  - figure out how to produce binary package for Linux and Windows
 
-# Linda
+## Linda
  - make GUI more practical for alignment
  - extend right panel by the new values
  - add support for screen detection
@@ -31,3 +33,5 @@
  - move TIFF file production from colorscreen utility to the main library; interface to Java
 
 #Done (Linda)
+ - Preview resizing
+ - Main window resizing
