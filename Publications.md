@@ -1,1 +1,2 @@
+ - M. Frouz, J. Gloc, J. Hubička: Restaurování historického obrazu, (M. Jícha, J. Šofr a kolektiv ed.) Živý film (Digitalizace filmu metodou DRA), Lepton Studio (2016) 249--258.
  - Geoffrey Barker, Jan Hubička, Mark Jacobs, Linda Kimrová, Kendra Meyer, Doug Peterson: [Finlay, Thames, Dufay, and Paget color screen process collections: Using digital registration of viewing screens to reveal original color](https://github.com/janhubicka/Color-Screen/blob/main/papers/FlorenceProceedingsManuscript-final.pdf), 2022  
