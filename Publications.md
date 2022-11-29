@@ -1,0 +1,1 @@
+ - Geoffrey Barker, Jan Hubička, Mark Jacobs, Linda Kimrová, Kendra Meyer, Doug Peterson: Finlay, Thames, Dufay, and Paget color screen process collections: Using digital registration of viewing screens to reveal original color, 2022
