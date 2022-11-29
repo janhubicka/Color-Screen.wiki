@@ -18,6 +18,7 @@ Our tool can:
 ## Table of contents
 
  - [[TODO]]: What needs to be done before release
+ - [[Publications]]
  - [[Supported Processes]]: List of supported processes
  - [[Collections]]: Known collections of additive color screen processes around the world
  - [[ColorScreenGUI|https://gitlab.mff.cuni.cz/kimroval/digital-coloring]]: Java based GUI
