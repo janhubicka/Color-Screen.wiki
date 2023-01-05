@@ -34,6 +34,28 @@ After installing MacPorts run in shell (Terminal): ```sudo port install clang-15
 
 More info here: [clang-15 MacPort website](https://ports.macports.org/port/clang-15/)
 
+# Install Hugin
+Hugin is software used by colorscreen-stich for stiching multiple shots into one image. Download and install [Hugin](https://hugin.sourceforge.io/download/).
+
+For using colorscreen-stich you need to export _cpfind_ command to your shell.
+You can do that temporarily from shell (Terminal): ```export PATH=/Applications/Hugin/tools_mac:$PATH```.
+To do this permanently, you have to edit the shell profile.
+
+For macOS Catalina and newer the default shell is **zsh**. You can edit it's config file (**~/.zshrc** or **~/.zsh_profile**) by:
+```
+nano ~/.zshrc
+```
+This creates the file and opens it, if it wasn't created before, or opens the already existing one.
+Add an export line to the file:
+```
+export PATH=/Applications/Hugin/tools_mac:$PATH
+```
+Confirm the change by ⌃O, hit **Return** and close the editor by ⌃X.
+Then reopen shell (Terminal) to apply the changes. If everything went good, ```echo $PATH``` should contain path to _cpfind_. You can also check it by typing `cpfind` in shell (Terminal). If _cpfind_ was not found, you can try edit the **~/.zsh_profile**, or you have bash (or other) shell and you need to apply this method on bash (or other) config files.
+
+More info here: [Setting PATH variable](https://techpp.com/2021/09/08/set-path-variable-in-macos-guide/).
+
+
 # Install ColorScreen
 * Clone (or download) [ColorScreen repository](https://github.com/janhubicka/Color-Screen).
 * From shell (Terminal) in the folder with source code (git repository) run following:
