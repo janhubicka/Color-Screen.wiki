@@ -18,12 +18,13 @@ Homebrew is package manager for macOS (needs Xcode).
 More info here: [website with instruction to install Homebrew](https://brew.sh/)
 
 ## Install additional libraries
-ColorScreen requires several packages:
-* [jpeg-turbo](https://libjpeg-turbo.org/) – ```brew install jpeg-turbo``` (run in shell)
-* [libtiff](http://www.libtiff.org/) – ```brew install libtiff``` (run in shell)
-* [gsl](https://www.gnu.org/software/gsl/) – ```brew install gsl``` (run in shell)
+ColorScreen requires several packages: [jpeg-turbo](https://libjpeg-turbo.org/), [libtiff](http://www.libtiff.org/), [gsl](https://www.gnu.org/software/gsl/)
+```
+brew install jpeg-turbo libtiff gsl
+```
 
 On Mac with Apple Silicon chip Homebrew installs packages into folder **/opt/homebrew/Cellar/**
+
 _Note: During configuration it can be handy to see mac’s hidden folders_ (⇧⌘.)
 
 # MacPorts
@@ -64,5 +65,27 @@ More info here: [Setting PATH variable](https://techpp.com/2021/09/08/set-path-v
 CC="/opt/local/bin/clang-mp-15" CXX="/opt/local/bin/clang++-mp-15" CXXFLAGS="-I/opt/homebrew/include" LDFLAGS="-L/opt/homebrew/lib" ./configure --prefix=<path where to build>
 make install
 ```
+# Install Multiblend
+Alternative tool for stitching (isn't replacing Hugin yet!). To install Multiblend on Mac with Apple Silicon it is requried to get Intel based Homebrew and addtional packages. Instruction to install Intel Homebrew are [here](https://medium.com/mkdir-awesome/how-to-install-x86-64-homebrew-packages-on-apple-m1-macbook-54ba295230f). Don't forget to edit the **~/.zshrc** file to keep the path to Homebrew and its alias permanent.
 
+After installing Intel Homebrew, install following packages: 
+[jpeg-turbo](https://libjpeg-turbo.org/), [libtiff](http://www.libtiff.org/), [libjpeg](https://libjpeg.sourceforge.net/), [libpng](http://www.libpng.org/pub/png/libpng.html):
+```
+axbrew install jpeg-turbo libjpeg libpng libtiff
+```
 
+From [Multiblend website](https://horman.net/multiblend/) download source code for macOS (multiblend2.0rc5.tar.gz). Move the file to you desired destination and open it. After unpacking Multiblend move in shell (Terminal) to its _src_ folder and from there run following in shell (Terminal):
+```
+gcc -I/usr/local/opt/jpeg-turbo/include -I/usr/local/homebrew/include -L/usr/local/opt/jpeg-turbo/lib  -L/usr/local/homebrew/lib -std=c++14 -msse4.1 -pthread -ffast-math -Ofast -o multiblend multiblend.cpp -target x86_64-apple-macos10.12 -lm -lpng -ltiff -ljpeg -lstdc++
+```
+To easy the use of multiblend you can add the following line to the **~/.zshrc** file:
+```
+export PATH=<path to multiblend folder>/multiblend/src/:$PATH
+```
+## Use Multiblend
+Run in shell (Terminal):
+```
+multiblend -o output_file.tif file1.tif file2.tif ...
+multiblend --save-seams output_seams_file.png --cache-threshold=8G --tempdir=/tmp  --all-threads -o output_file.png file1.tif file2.tif ...
+```
+```--save-seams``` shows aligning of image and ```--cache-threshold``` sets how much memory multiblend can use during computation.
