@@ -1,7 +1,7 @@
 _Tested on MacBook Pro with M1 chip and macOS Ventura._
 # Xcode
 Xcode developer tools are needed for installing Homebrew and MacPort.
-Homebrew is needed for isntalling addtional libraries: jpeg-turbo, libtiff, gsl.
+Homebrew is needed for installing addtional libraries: jpeg-turbo, libtiff, gsl.
 MacPort is needed for installing clang15 which has OpenMP and other funcionality required by this project.
 
 1. Download and install latest Xcode from [Apple developer website](https://developer.apple.com/download/all/)
@@ -23,7 +23,7 @@ ColorScreen requires several packages: [jpeg-turbo](https://libjpeg-turbo.org/),
 brew install jpeg-turbo libtiff gsl
 ```
 
-On Mac with Apple Silicon chip Homebrew installs packages into folder **/opt/homebrew/Cellar/**
+On Mac with Apple Silicon chip, Homebrew installs packages into folder **/opt/homebrew/Cellar/**
 
 _Note: During configuration it can be handy to see mac’s hidden folders_ (⇧⌘.)
 
@@ -42,7 +42,7 @@ For using colorscreen-stich you need to export _cpfind_ command to your shell.
 You can do that temporarily from shell (Terminal): ```export PATH=/Applications/Hugin/tools_mac:$PATH```.
 To do this permanently, you have to edit the shell profile.
 
-For macOS Catalina and newer the default shell is **zsh**. You can edit it's config file (**~/.zshrc** or **~/.zsh_profile**) by:
+For macOS Catalina and newer, the default shell is **zsh**. You can edit it's config file (**~/.zshrc** or **~/.zsh_profile**) by:
 ```
 nano ~/.zshrc
 ```
@@ -52,7 +52,7 @@ Add an export line to the file:
 export PATH=/Applications/Hugin/tools_mac:$PATH
 ```
 Confirm the change by ⌃O, hit **Return** and close the editor by ⌃X.
-Then reopen shell (Terminal) to apply the changes. If everything went good, ```echo $PATH``` should contain path to _cpfind_. You can also check it by typing `cpfind` in shell (Terminal). If _cpfind_ was not found, you can try edit the **~/.zsh_profile**, or you have bash (or other) shell and you need to apply this method on bash (or other) config files.
+Then reopen shell (Terminal) to apply the changes. If everything went good, ```echo $PATH``` should write out list of paths that contains path to _cpfind_. You can also check it by typing `cpfind` in shell (Terminal). If _cpfind_ was not found, you can try edit the **~/.zsh_profile**, or you have bash (or other) shell and you need to apply this method on bash (or other) config files.
 
 More info here: [Setting PATH variable](https://techpp.com/2021/09/08/set-path-variable-in-macos-guide/).
 
@@ -87,7 +87,7 @@ From [Multiblend website](https://horman.net/multiblend/) download source code f
 ```
 gcc -I/usr/local/opt/jpeg-turbo/include -I/usr/local/homebrew/include -L/usr/local/opt/jpeg-turbo/lib  -L/usr/local/homebrew/lib -std=c++14 -msse4.1 -pthread -ffast-math -Ofast -o multiblend multiblend.cpp -target x86_64-apple-macos10.12 -lm -lpng -ltiff -ljpeg -lstdc++
 ```
-To easy the use of multiblend you can add the following line to the **~/.zshrc** file:
+To use multiblend comfortably you can add the following line to the **~/.zshrc** file:
 ```
 export PATH=<path to multiblend folder>/multiblend/src/:$PATH
 ```
