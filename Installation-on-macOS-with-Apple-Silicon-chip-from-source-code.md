@@ -1,3 +1,4 @@
+_Tested on MacBook Pro with M1 chip and macOS Ventura._
 # Xcode
 Xcode developer tools are needed for installing Homebrew and MacPort.
 Homebrew is needed for isntalling addtional libraries: jpeg-turbo, libtiff, gsl.
