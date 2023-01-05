@@ -65,6 +65,15 @@ More info here: [Setting PATH variable](https://techpp.com/2021/09/08/set-path-v
 CC="/opt/local/bin/clang-mp-15" CXX="/opt/local/bin/clang++-mp-15" CXXFLAGS="-I/opt/homebrew/include" LDFLAGS="-L/opt/homebrew/lib" ./configure --prefix=<path where to build>
 make install
 ```
+To use colorscreen comfortably you can edit the **~/.zshrc** file and add the following line:
+```
+export PATH=<path to colorscreen build>/bin/:$PATH
+```
+## Use of ColorScreen Stitch
+```
+colorscreen-stitch output.tif parameters.par <xdim> <ydim> imag11.tif img12.tif ....
+```
+
 # Install Multiblend
 Alternative tool for stitching (isn't replacing Hugin yet!). To install Multiblend on Mac with Apple Silicon it is requried to get Intel based Homebrew and addtional packages. Instruction to install Intel Homebrew are [here](https://medium.com/mkdir-awesome/how-to-install-x86-64-homebrew-packages-on-apple-m1-macbook-54ba295230f). Don't forget to edit the **~/.zshrc** file to keep the path to Homebrew and its alias permanent.
 
@@ -82,7 +91,7 @@ To easy the use of multiblend you can add the following line to the **~/.zshrc**
 ```
 export PATH=<path to multiblend folder>/multiblend/src/:$PATH
 ```
-## Use Multiblend
+## Use of Multiblend
 Run in shell (Terminal):
 ```
 multiblend -o output_file.tif file1.tif file2.tif ...
