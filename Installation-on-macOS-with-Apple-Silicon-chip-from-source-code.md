@@ -36,9 +36,9 @@ After installing MacPorts run in shell (Terminal): ```sudo port install clang-15
 More info here: [clang-15 MacPort website](https://ports.macports.org/port/clang-15/)
 
 # Install Hugin
-Hugin is software used by colorscreen-stich for stiching multiple shots into one image. Download and install [Hugin](https://hugin.sourceforge.io/download/).
+Hugin is software used by colorscreen-stitch for stitching multiple shots into one image. Download and install [Hugin](https://hugin.sourceforge.io/download/).
 
-For using colorscreen-stich you need to export _cpfind_ command to your shell.
+For using colorscreen-stitch you need to export _cpfind_ command to your shell.
 You can do that temporarily from shell (Terminal): ```export PATH=/Applications/Hugin/tools_mac:$PATH```.
 To do this permanently, you have to edit the shell profile.
 
