@@ -42,7 +42,7 @@ For using colorscreen-stich you need to export _cpfind_ command to your shell.
 You can do that temporarily from shell (Terminal): ```export PATH=/Applications/Hugin/tools_mac:$PATH```.
 To do this permanently, you have to edit the shell profile.
 
-For macOS Catalina and newer, the default shell is **zsh**. You can edit it's config file (**~/.zshrc** or **~/.zsh_profile**) by:
+For macOS Catalina and newer, the default shell is **zsh**. You can edit its config file (**~/.zshrc** or **~/.zsh_profile**) by:
 ```
 nano ~/.zshrc
 ```
