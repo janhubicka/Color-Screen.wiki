@@ -71,7 +71,7 @@ export PATH=<path to colorscreen build>/bin/:$PATH
 ```
 ## Use of ColorScreen Stitch
 ```
-colorscreen-stitch output.tif parameters.par <xdim> <ydim> imag11.tif img12.tif ....
+colorscreen-stitch output.tif parameters.par <xdim> <ydim> imag11.tif img12.tif ...
 ```
 
 # Install Multiblend
