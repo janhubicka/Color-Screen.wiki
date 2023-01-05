@@ -1,1 +1,0 @@
-Tested on MacBook Pro with M1 and macOS Ventura.
