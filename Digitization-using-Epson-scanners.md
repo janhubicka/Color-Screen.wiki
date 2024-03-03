@@ -14,6 +14,7 @@ Configure them as follows
  - **Media**: Either **slide film** for transparencies or **B/W Negative** for negatives. This affects the way Vuescan choses exposure time so it is not good idea to scan negatives as slides or vice versa. **Color negative** also adjusts the analog gain for orange mask of modern negatives which is not a good idea.
  - **Bits per pixel**: Either **64 bit RGBI** for scanning with infrared or **48 bit RGB** for scanning without.
  - **Preview Resolution**: Probably best set to default. Setting it too low will make preview faster, but also reduce autoexposure quality.
+ - **Scan resolution**: 1600 for Transparency or 2400 for Transparency 8x10
  - **Skew**: Please keep it to 0. Rotating image breaks the geometry and makes it harder to fix it later.
  - **Auto Save**: I find it useful to set it to **Scan**.
  - **Lock exposure**: Keep it disabled unless you need to adjust exposure manually as discussed below.
@@ -39,6 +40,16 @@ Most of settings here are not relevant since we are going to save RAW file.
 ![obrazek](https://github.com/janhubicka/Color-Screen/assets/46065755/d9d7fbf1-b3a7-4123-a2d2-d2bb3bafc360)
 Here enable **Raw file** and set **Raw file type** to match mode in Input tab (**64 bit RGBI** for scanning with infrared or **48 bit RGB** for scanning without). Leave **Raw save film** disabled.
 
+## Prefs
+It is possible to enable live histogram by setting **Graph type** to **RAW** and **Histogram type** to **Linear**.
+![obrazek](https://github.com/janhubicka/Color-Screen/assets/46065755/03874b5a-f388-4431-bff7-9665b6949927)
 
 
 Be sure to do Preview for every slide after the vuescan was correctly configured, so exposure times are computed correctly. Then pressing Scan should give an output file.
+
+Scanning then takes two passes. First pass is RGB
+![obrazek](https://github.com/janhubicka/Color-Screen/assets/46065755/27f620a2-f1a4-494e-8b7d-3df7b74361df)
+Second pass is infrared
+![obrazek](https://github.com/janhubicka/Color-Screen/assets/46065755/0cd2a63f-30ab-4710-ba33-f1dc35cef9d5)
+Once done final scan will appear
+![obrazek](https://github.com/janhubicka/Color-Screen/assets/46065755/77e68a55-4276-4d61-802f-1d5b262d0d18)
