@@ -22,7 +22,7 @@ Configure them as follows
 
 ### Locking exposure
 Lock exposure feature is on the end of the Input tab
-![obrazek](https://github.com/janhubicka/Color-Screen/assets/46065755/74cc99dc-2ed4-4402-b5d7-ffb14da5644d)
+![obrazek](https://github.com/janhubicka/Color-Screen/assets/46065755/a6cc619f-6324-4544-9932-10e72a663c0b)
 
 ## Crop
 ![obrazek](https://github.com/janhubicka/Color-Screen/assets/46065755/32ed6c41-e892-46ee-a592-e5f193afd1e0)
