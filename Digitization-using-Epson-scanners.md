@@ -1,0 +1,2 @@
+Epson scanners can are supported by Epson Scan, Silverfast and Vuescan.
+In order to digitize infrared channel it is necessary to save to RAW files. These are not supported by Epson scan. Moreover Silverfast does not seem to allow to confiugre in-scanner exposure. We thus strongly recommend vuescan.
