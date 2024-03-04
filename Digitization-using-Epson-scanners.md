@@ -47,9 +47,5 @@ It is possible to enable live histogram by setting **Graph type** to **RAW** and
 
 Be sure to do Preview for every slide after the vuescan was correctly configured, so exposure times are computed correctly. Then pressing Scan should give an output file.
 
-Scanning then takes two passes. First pass is RGB
-![obrazek](https://github.com/janhubicka/Color-Screen/assets/46065755/27f620a2-f1a4-494e-8b7d-3df7b74361df)
-Second pass is infrared
-![obrazek](https://github.com/janhubicka/Color-Screen/assets/46065755/0cd2a63f-30ab-4710-ba33-f1dc35cef9d5)
-Once done final scan will appear
+Scanning then takes two passes. First pass is RGB. The live display should show somewhat dark image (due to linear gamma) but with reasonable contrast.  Then the second pass will be infrared, which will show black and white preview. Once done final scan will appear
 ![obrazek](https://github.com/janhubicka/Color-Screen/assets/46065755/77e68a55-4276-4d61-802f-1d5b262d0d18)
