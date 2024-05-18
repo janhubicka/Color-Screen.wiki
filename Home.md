@@ -16,11 +16,11 @@ Our tool can:
  - Make the photographs easy to view on digital screen and prints. Scans of additive color screen processes are hard dispay or print because the color screen patterns become more apparent than in the original and colors gets shifted. It is a common practice to digitize them in low resolution or somewhat out of focus to reduce unwanted artifacts or apply various noise reduction tools. We implement special demosaicing algorithms which understand the specific color screen used and produce smoother digital file without losing fine details of the image.
 
 ## Table of contents
-
- - [[TODO]]: What needs to be done before release
+ - [[Rendering Algorithms]]: Description of Color-Screen's rendering pipeline and main parameters
  - [[Supported Processes]]: List of supported processes
  - [[Collections]]: Known collections of additive color screen processes around the world
  - [[ColorScreenGUI|https://gitlab.mff.cuni.cz/kimroval/digital-coloring]]: Java based GUI
  - [[colorscreen|https://github.com/janhubicka/Color-Screen]]: Library, command line utility and a legacy GTK2 based GUI
  - [[Digitization]]: Guidelines for digitizing additive color processes
  - [[Publications]]
+ - [[TODO]]: What needs to be done before release
