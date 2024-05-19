@@ -78,7 +78,13 @@ The following parameters controls the linearization process and they are applied
 
    During digitization light passes from the light source through the filters and the emulsion (which is assumed to be close to neutral density filter) and color filters used on the top of the scanner CCD. If it was possible to capture each filter alone (without the photographic emulsion adjusting the density) one would obtain r, g, b values of the each filter as perceived by the scanner.  Based on this it is possible to produce 3 equations which makes it possible to compute from scanned RGB value the density of the emulsion. `mix_red`, `mix_green` and `mix_blue` are solution to the equations. Value is further compensates by mix_dark, which should ideally be (0,0,0) but it is practical to offset it in some situation (such as when the value is computed using the actual infrared channel). 
 
-    The simulated infrared channel is computed as _ir_=(_r_-`mix_dark`.`red`)`mix_red`+(_g_-`mix_dark`.`blue`)`mix_green`+(_b_-`mix_dark.green)mix_blue. Here _r_, _g_ and _b_ are linearized RGB values of the pixel inspected. Meaningful of `mix_dark` values are in range (-1,1). 
+    The simulated infrared channel is computed as: 
+
+    _ir_=(_r_-`mix_dark`.`red`)`mix_red`+(_g_-`mix_dark`.`blue`)`mix_green`+(_b_-`mix_dark`.green)`mix_blue`. 
+
+    Here _r_, _g_ and _b_ are linearized RGB values of the pixel inspected. 
+
+    Meaningful of `mix_dark` values are in range (-1,1). `mix_red`, `mix_green` and `mix_blue` can be both positive and negative.
 
 
 ### Future plans
