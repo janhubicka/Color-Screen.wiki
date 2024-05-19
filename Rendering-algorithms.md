@@ -63,13 +63,13 @@ The following parameters controls the linearization process and they are applied
 
    When backlight correction is enabled `backlight_correction_black` can be used to fine-adjust black point in case it drifts between the captures. This is value added prior backlight correction and subtracted later. 
 
-   Meaningful values are in range of -1 and 1 (usually very close to 0).
+   Meaningful values are in range of -1 and 1 (usually very close to 0). For stitched scans it is possible to adjust this value for each tile individually using `tile_adjustments`
 - `dark_point`: in the linearized data it is important for value 0 to represent actual black.  In some scans black is shifted. To compensate for this dark_point is subtracted from the input data after gamma correction. 
 
-   Meaningful values are in range of 0 and 1 (usually very close to 0)
+   Meaningful values are in range of 0 and 1 (usually very close to 0). For stitched scans it is possible to adjust this value for each tile individually using `tile_adjustments`
 - `scan_exposure`: input data are multiplied by this value after `dark_point` is subtracted. This has de-facto same effect as `brightness` parameter described later, but it is applied early and is useful primarily to compensate different exposures in stitched panoramas.
 
-   Meaninful values are greater than 0.
+   Meaninful values are greater than 0. For stitched scans it is possible to adjust this value for each tile individually using `tile_adjustments`
 
 Overall formula is:
 
