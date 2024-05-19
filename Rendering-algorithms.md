@@ -1,7 +1,3 @@
-
-
-
-
 # Rendering pipeline for processes with regular screens
 
 <table align=center>
@@ -71,13 +67,13 @@ The following parameters controls the linearization process and they are applied
 - `dark_point`: in the linearized data it is important for value 0 to represent actual black.  In some scans black is shifted. To compensate for this dark_point is subtracted from the input data after gamma correction. 
 
    Meaningful values are in range of 0 and 1 (usually very close to 0)
-- `scan_exposure`: input data are multiplied by this value after `dark_point` is subtracted. This has de-facto same effect as `brightness` parameter described later, but it is applied early and is useful primarily to compensate different exposures in stitched panormas.
+- `scan_exposure`: input data are multiplied by this value after `dark_point` is subtracted. This has de-facto same effect as `brightness` parameter described later, but it is applied early and is useful primarily to compensate different exposures in stitched panoramas.
 
    Meaninful values are greater than 0.
 
 Overall formula is:
 
-_linear_=apply_backlight_correction ((apply_gamma (_input_, `gamma`) - `dark_point`) scan_exposure)
+_linear_ = apply_backlight_correction ((apply_gamma (_input_, `gamma`) - `dark_point`) scan_exposure)
 
 where apply_gamma (_input_, `gamma`) = pow (_input_, `gamma`) if `gamma`>0 or it computes sRGB gamma function as specified in sRGB colorspace.
 
