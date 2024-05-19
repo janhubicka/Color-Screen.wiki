@@ -99,7 +99,7 @@ During digitization light passes from the light source through the filters and t
 
 The simulated infrared channel is computed as: 
 
-_ir_=(_r_-`mix_dark`.red)`mix_weights`.red+(_g_-`mix_dark`.green)`mix_weights`.green+(_b_-`mix_weights`.blue)`mix_blue`. 
+_ir_=(_r_-`mix_dark`.red)`mix_weights`.red+(_g_-`mix_dark`.green)`mix_weights`.green+(_b_-`mix_dark`.blue)`mix_weights`.blue. 
 
 Here _r_, _g_ and _b_ are linearized RGB values of the pixel inspected. 
 
