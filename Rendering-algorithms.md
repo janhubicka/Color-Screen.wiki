@@ -74,17 +74,7 @@ The following parameters controls the linearization process and they are applied
 - `scan_exposure`: input data are multiplied by this value after `dark_point` is subtracted. This has de-facto same effect as `brightness` parameter described later, but it is applied early and is useful primarily to compensate different exposures in stitched panormas.
 
    Meaninful values are greater than 0.
-- `mix_dark`, `mix_red`, `mix_green`, `mix_blue`:  Parameters used to produce simulated infrared channel in the situation when scan does not contain it. Additive color processes uses 3 color filters (red, green and blue) and black and white emulsion. 
 
-   During digitization light passes from the light source through the filters and the emulsion (which is assumed to be close to neutral density filter) and color filters used on the top of the scanner CCD. If it was possible to capture each filter alone (without the photographic emulsion adjusting the density) one would obtain r, g, b values of the each filter as perceived by the scanner.  Based on this it is possible to produce 3 equations which makes it possible to compute from scanned RGB value the density of the emulsion. `mix_red`, `mix_green` and `mix_blue` are solution to the equations. Value is further compensates by mix_dark, which should ideally be (0,0,0) but it is practical to offset it in some situation (such as when the value is computed using the actual infrared channel). 
-
-    The simulated infrared channel is computed as: 
-
-    _ir_=(_r_-`mix_dark`.red)`mix_red`+(_g_-`mix_dark`.blue)`mix_green`+(_b_-`mix_dark`.green)`mix_blue`. 
-
-    Here _r_, _g_ and _b_ are linearized RGB values of the pixel inspected. 
-
-    Meaningful of `mix_dark` are values are in range (-1,1). `mix_red`, `mix_green` and `mix_blue` can be both positive and negative.
 
 
 ### Future plans
@@ -101,7 +91,18 @@ Realistic simulation of what happens when negative is copied to a transparency i
 
 
 ## Channel mixing
-When only RGB scan of a color transparency is available, it is possible to estimate the original black and white transparency by mixing RGB channels to grayscale with a certain weights.  These weights are given by `mix_weights` and needs to be deterined for each color screen and each scanner separately. This is not as precise as having a scan of original negative or infrared scan of the transparency but still can yield good results especially if the original is very faded. Dyes in some originals, which were projected, are so faded that they appear almost transparent in blue channel which makes this conversion easy. However the better original viewing screen is, the harder is to get reasonable output form this step.
+When only RGB scan of a color transparency is available, it is possible to estimate the original black and white transparency by mixing RGB channels to grayscale with a certain weights.
+
+In theory it is possible to recover the infrared channel of the scan using the RGB data.  
+During digitization light passes from the light source through the filters and the emulsion (which is assumed to be close to neutral density filter) and color filters used on the top of the scanner CCD. Knowing RGB values of the scanner's response to the red, green and blue filters of the color screen it is possible possible to produce 3 equations which makes it possible to compute from scanned RGB value the density of the emulsion. `mix_weights`.red, `mix_weights`.green and `mix_weights`.blue are solution to the equations. Value is further compensated by `mix_dark`, which should ideally be (0,0,0) but it is practical to offset it in some situation (such as when the value is computed using the actual infrared channel). 
+
+The simulated infrared channel is computed as: 
+
+_ir_=(_r_-`mix_dark`.red)`mix_weights`.red+(_g_-`mix_dark`.blue)`mix_weights`.blue+(_b_-`mix_weights`.blue)`mix_blue`. 
+
+Here _r_, _g_ and _b_ are linearized RGB values of the pixel inspected. 
+
+Meaningful of `mix_dark` are values are in range (-1,1). `mix_red`, `mix_green` and `mix_blue` can be both positive and negative.
 
 ## Viewing screen registration
 <P ALIGN="center">
