@@ -73,10 +73,11 @@ The following parameters controls the linearization process and they are applied
 
 Overall formula is:
 
-_linear_ = apply_backlight_correction ((apply_gamma (_input_, `gamma`) - `dark_point`) scan_exposure)
+_linear_ = apply_backlight_correction ((apply_gamma (_input_, `gamma`) - `dark_point`) `scan_exposure`)
 
-where apply_gamma (_input_, `gamma`) = pow (_input_, `gamma`) if `gamma`>0 or it computes sRGB gamma function as specified in sRGB colorspace.
-
+Where:
+ - apply_gamma (_input_, `gamma`) = pow (_input_, `gamma`) if `gamma`>0 or it computes sRGB gamma function as specified in sRGB colorspace.
+ - apply_backlight_correction (_intput_) = (_input_ - `backlight_correction_black` - _black_correction_) * _exposure_correction_ + `backlight_correction_black`. Here _black_correction_ and _exposure_correction_ are taken from the precomputed backlight correction table and depends on the position of the pixel processed.
 ### Future plans
 The fact that most museums does not preserve raw data and master tiff files has been already digitally altered (converted to sRGB or sGray color space, sharpened and level adjusted) presents important problem. We may add more controls making linearization more precise, but once such transformations has been done reverting them includes a lot of guesswork.
 
