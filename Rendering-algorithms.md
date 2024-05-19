@@ -80,11 +80,11 @@ The following parameters controls the linearization process and they are applied
 
     The simulated infrared channel is computed as: 
 
-    _ir_=(_r_-`mix_dark`.`red`)`mix_red`+(_g_-`mix_dark`.`blue`)`mix_green`+(_b_-`mix_dark`.green)`mix_blue`. 
+    _ir_=(_r_-`mix_dark`.red)`mix_red`+(_g_-`mix_dark`.blue)`mix_green`+(_b_-`mix_dark`.green)`mix_blue`. 
 
     Here _r_, _g_ and _b_ are linearized RGB values of the pixel inspected. 
 
-    Meaningful of `mix_dark` values are in range (-1,1). `mix_red`, `mix_green` and `mix_blue` can be both positive and negative.
+    Meaningful of `mix_dark` are values are in range (-1,1). `mix_red`, `mix_green` and `mix_blue` can be both positive and negative.
 
 
 ### Future plans
