@@ -1,3 +1,8 @@
+# Rendering algorithms
+ - [[Rendering algorithms: Linearization]]
+
+   Gamma, backlight correction, scanner exposure and dark point compensation
+
 # Rendering pipeline for processes with regular screens
 
 <table align=center>
