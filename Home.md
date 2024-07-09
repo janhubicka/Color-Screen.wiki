@@ -21,6 +21,7 @@ Our tool can:
  - [[Collections]]: Known collections of additive color screen processes around the world
  - [[ColorScreenGUI|https://gitlab.mff.cuni.cz/kimroval/digital-coloring]]: Java based GUI
  - [[colorscreen|https://github.com/janhubicka/Color-Screen]]: Library, command line utility and a legacy GTK2 based GUI
+   - [[colorscreen]]: Using the command line utility
  - [[Digitization]]: Guidelines for digitizing additive color processes
  - [[Publications]]
  - [[TODO]]: What needs to be done before release
