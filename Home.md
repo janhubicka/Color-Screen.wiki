@@ -24,4 +24,3 @@ Our tool can:
    - [[colorscreen]]: Using the command line utility
  - [[Digitization]]: Guidelines for digitizing additive color processes
  - [[Publications]]
- - [[TODO]]: What needs to be done before release
