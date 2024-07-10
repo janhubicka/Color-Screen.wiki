@@ -117,3 +117,23 @@ The algorithm uses `screen_blur` to estimate loss of saturation caused by the re
 
 ### Fast data collection
 Center of every color patch is identified and the luminosity is given using the bicubic interpolation. This is useful especially for very low resolution scans where there are too few pixels corresponding to a given patch.
+
+### Rendering modes
+The image can be rendered in mutiple ways
+
+## original
+This mode passes data from the original scan to the output. It may correct geometrical errors and it can also turn original scan into HD data with scanner profile which can then be viewed in general image manipulation programs with HDR support. The output is either monochrome or color.  For color scans the monochrome output is eitehr the infrared channel (if available and enabled) or simulated infrared channel based on channel mixing.  Sharpenning is applied to monochrome data only.
+
+`scanner_red`, `scanner_green`, `scanner_blur` parameters can be used to specify matrix profile representing scanner reaction to a given process.
+
+## interpolated original
+This mode renders image in original color but performs demosaicing based on the knowledge of the color screen. This is useful when it is desired to reproduce the photograph as it appears physically but the output device is not capable of reproducing faithfully the color pattern.
+
+Scanner profile can be applied.
+
+## profiled original
+## interpolated profiled original
+This output mode works same way as `original` and `interpolated original` however it makes use of the matrix profile specified by `profiled_red`, `profiled_green` and `profiled_blue` which can be used to translate scanner's RGB data to estimated separations of the original process. Solver is available to determine this profile based on known spots of the scan.
+
+## interpolated_diff
+This mode compares output of `interpolated profiled original` with the `interpolated` rendering.  One makes use of the color profile while other takes into acount the spartial information about the color screen.  for quality scans, if the color screen is faded uniformly and if profiling is done correctly, the outputs should match.
