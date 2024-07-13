@@ -4,7 +4,11 @@ Result of some rendering modes (such as interpolated) is an RGB image in the col
 Color models are either bases on XYZ (or xy or xyY) values of the primaries or they use spectra measurement. If spectra is available, then it is possible to accurately simulate different types of backlight. Early color photographs were usually viewed with daylight or projected using Tungsten light.
 
 For Dufaycolor there is also mode which attempts to restore original colors of the screen based on simulated reaction of the film using given set of dyes in the color screen filter.
+Spectra can be exported using `colorscreen` utility. For example 
 
+        colorscreen lab save-dyes wratten-red.dat wratten-blue.dat wratten-green.dat wratten_25_58_47_kodak_1945
+
+will save wratten filters into `wratten-red.dat`, `wratten-blue.dat`, and `wratten-green.dat` files.
 ### none
 Perform no color transformations.  Useful for debugging
 
@@ -74,8 +78,6 @@ Colors based on spectrum of Wratten filters as published by Kodak "Wratten light
 <BR>
 Digitized data based on published table
 </P>
-
-Data can be exported using `colorscreen lab save-dyes wratten-red.dat wratten-blue.dat wratten-green.dat wratten_25_58_47_kodak_1945`.
 
 ### dufaycolor_reseau_by_dufaycolor_manual
 Spectra based on charts in the Dufaycolor manual. Those are clearly not realistic, but represents the intended sensitivity of the film.
