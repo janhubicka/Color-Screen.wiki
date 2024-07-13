@@ -291,7 +291,7 @@ Data can be exported using `colorscreen lab save-dyes wratten-red.dat wratten-bl
 Spectra based on charts in the Dufaycolor manual. Those are clearly not realistic, but represents the intended sensitivity of the film.
 
 <P ALIGN="center">
-<IMG SRC="https://github.com/user-attachments/assets/fd192018-8436-47ad-992f-e72674d3efe1" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/fd192018-8436-47ad-992f-e72674d3efe1" WIDTH="50%">
 <BR>
 Published chart
 <BR>
@@ -335,4 +335,20 @@ Digitized data
 </P>
 Spectrum published in Cornwell-Clyne, Adrian (1951) Colour Cinematography. Third. Champman & Hall. Available at:https://archive.org/details/dli.ministry.11295.
 
+### dufaycolor_reseau_by_color_cinematography_spectra_correction
+"Camera profile" based on the previous spectral measurement and estimate of the spectral resonse of Dufaycolor emulsion. This compensates for some weak points of the process (such as desatured yellows) and can make correction of color cast based by different spectra of the light when photograph was taken.
 
+### dufaycolor_reseau_by_harrison_horner_spectra
+<P ALIGN="center">
+<IMG SRC="https://github.com/user-attachments/assets/bf061229-5662-48e5-8995-32e57fef8ae6" WIDTH="60%">
+<BR>
+Published chart (better scan would be greatly appreciated)
+<BR>
+<IMG SRC="https://github.com/user-attachments/assets/1ef80bcc-ed4b-4e6c-ac40-8a9554c384a9" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/d37d27f0-5bc7-4220-9555-c9fe3377b24e" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/da0ab6f5-55e3-40ad-8f47-405c8e022ece" WIDTH="30%">
+<BR>
+Digitized data
+</P>
+
+Spectrum published in Harrison, Horner: Principles of Dufaycolor printing, The photographic journal, 1939
