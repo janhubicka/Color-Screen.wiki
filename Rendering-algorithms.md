@@ -212,16 +212,16 @@ Same as above but scale by relative patch sizes
 
 Try to perform demosaicing which works without knowledge of the screen (and can be applied to Autochrome, for example).
 
-== Color models
+## Color models
 Result of some rendering modes (such as interpoalted) is an RGB image in the color space of the color process used to take the photogrpah. In order to display it correctly, it is necessary to convert it to modern color space (such as sRGB, ProphotoRGB or XYZ). Color models define how colors are converted. The following are available
 
-=== none
+### none
 Perform no color transformations.  Useful for debugging
 
-=== red, green, blue
+### red, green, blue
 Shown red, green or blue separation
 
-=== Wall max separation
+### Wall max separation
 <P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/c499902c-3381-4e29-b238-94bad7a54e75"></P>
 Use colors that are best separating human vision according to book: Wall EJ. Practical color photography. American Photographic Publishing Company; 1922.
 
@@ -238,17 +238,29 @@ This is interpreted as xy values
  - green: 0.059325533,0.829425776 (518nm)
  - blue: 0.143960396, 0.02970297 (460nm)
 
-=== paget
+### paget
 RGB values which looked good for early set of scans of paget plates available.  This setting will be replaced by better one once paged color dyes are understood
 
- - red: 0.674, 0.325
- - green:  0.059325533,0.829425776
- - blue: 0.143960396, 0.02970297
-
-=== Miethe_Goerz_reconstructed_by_Wagner
-Colors used in Goertz projector (designed by Miethe) as reconstructed by Jens Wagner in his Phd Thesis.
-
+This is interpreted as xy values
 
  - red: 0.674, 0.325
  - green:  0.059325533,0.829425776
  - blue: 0.143960396, 0.02970297
+
+### Miethe_Goerz_reconstructed_by_Wagner
+Colors used in Goertz projector (designed by Miethe) as reconstructed in Wagner, J. (2006) Die additive Dreifarbenfotografie nach Adolf Miethe. Master thesis. Technische Universität München.
+
+This is interpreted as xy values
+
+ - red: 0.674, 0.325
+ - green:  0.182, 0.747
+ - blue: 0.151, 0.041
+
+### Miethe_Goerz_mesured_by_Wagner
+Colors of aged filters used in Goertz projector (designed by Miethe) as measured in Wagner, J. (2006) Die additive Dreifarbenfotografie nach Adolf Miethe. Master thesis. Technische Universität München.
+
+This is interpreted as xy values
+
+ - red: 0.620, 0.315
+ - green:  0.620, 0.315
+ - blue: 0.182, 0.135
