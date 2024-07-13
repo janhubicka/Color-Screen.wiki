@@ -1,5 +1,10 @@
 # Rendering modes
-The image can be rendered in multiple ways
+The image can be rendered in multiple ways. For producing final image, the best results are achieved by `interpolated` or `predictive` for processes with regular color screen. The first produces smoother image while the second is better for enlargements by preserving more detail.
+For processes with stochastic screen `screen detection with relaxation` is most useful.
+
+Sometimes it is useful to render image in colors as seen in the scan. Then either `original` or `interpolated original` is good choice.
+
+When working with gui, `original`, `interpolated` (for regular screen processes) and `screen detection nearest` (for stochastic screen processes) are most useful.
 
 ## original
 <P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/0fb8cb07-359e-4712-9ac6-85bfc73f688d" WIDTH="50%"></P>
@@ -7,6 +12,7 @@ The image can be rendered in multiple ways
 This mode passes data from the original scan to the output. It may correct geometrical errors and it can also turn original scan into HD data with scanner profile which can then be viewed in general image manipulation programs with HDR support. The output is either monochrome or color.  For color scans the monochrome output is eitehr the infrared channel (if available and enabled) or simulated infrared channel based on channel mixing.  Sharpenning is applied to monochrome data only.
 
 `scanner_red`, `scanner_green`, `scanner_blur` parameters can be used to specify matrix profile representing scanner reaction to a given process.
+
 
 ## interpolated original (requires registered regular screen)
 <P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/cdaf7338-eebb-427a-ba50-10b0185445d0" width="50%" ALT="Example of rendered image"></P>
