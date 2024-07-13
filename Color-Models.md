@@ -131,8 +131,8 @@ Spectrum published in Cornwell-Clyne, Adrian (1951) Colour Cinematography. Third
 Published chart (better scan would be greatly appreciated)
 <BR>
 <IMG SRC="https://github.com/user-attachments/assets/1ef80bcc-ed4b-4e6c-ac40-8a9554c384a9" WIDTH="30%">
-<IMG SRC="https://github.com/user-attachments/assets/d37d27f0-5bc7-4220-9555-c9fe3377b24e" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/da0ab6f5-55e3-40ad-8f47-405c8e022ece" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/d37d27f0-5bc7-4220-9555-c9fe3377b24e" WIDTH="30%">
 <BR>
 Digitized data
 </P>
@@ -147,8 +147,8 @@ Spectrum published in Harrison, Horner: Principles of Dufaycolor printing, The p
 Published chart (better scan would be greatly appreciated)
 <BR>
 <IMG SRC="https://github.com/user-attachments/assets/759c74e0-854f-4426-9113-3a367d2d15b8" WIDTH="30%">
-<IMG SRC="https://github.com/user-attachments/assets/eb41032a-6027-4408-8c85-85f8757e9eff" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/ac9431d7-a83f-4e77-bb74-50f916b94cd1" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/eb41032a-6027-4408-8c85-85f8757e9eff" WIDTH="30%">
 <BR>
 Digitized data
 </P>
@@ -163,8 +163,8 @@ Spectrum published in Collin, Giles: Color photography, Journal of society of dy
 Published chart (better scan would be greatly appreciated)
 <BR>
 <IMG SRC="https://github.com/user-attachments/assets/4a6b01a5-a2b9-4fc8-bc0c-414576c2e4e8" WIDTH="30%">
-<IMG SRC="https://github.com/user-attachments/assets/71bd8893-1e16-4690-99c0-e487ab3a6cad" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/f3f837e4-fbd4-4548-9820-11bcfca58139" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/71bd8893-1e16-4690-99c0-e487ab3a6cad" WIDTH="30%">
 <BR>
 Digitized data
 </P>
