@@ -352,3 +352,21 @@ Digitized data
 </P>
 
 Spectrum published in Harrison, Horner: Principles of Dufaycolor printing, The photographic journal, 1939
+### dufaycolor_reseau_by_harrison_horner_spectra_correction
+"Camera profile" based on spectrum above.
+### dufaycolor_reseau_by_collins_giles_spectra
+<P ALIGN="center">
+<IMG SRC="https://github.com/user-attachments/assets/39bcbd28-2c25-48d8-943b-fb6c3f903246" WIDTH="60%">
+<BR>
+Published chart (better scan would be greatly appreciated)
+<BR>
+<IMG SRC="https://github.com/user-attachments/assets/759c74e0-854f-4426-9113-3a367d2d15b8" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/eb41032a-6027-4408-8c85-85f8757e9eff" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/ac9431d7-a83f-4e77-bb74-50f916b94cd1" WIDTH="30%">
+<BR>
+Digitized data
+</P>
+Spectrum published in Collin, Giles: Color photography, Journal of society of dyers and colorist, 1952
+### dufaycolor_reseau_by_collins_giles_spectra_correction
+"Camera profile" based on spectrum above.
+![reseau-screen-photography-its-matherials-and-processes](https://github.com/user-attachments/assets/da6f2b27-3164-4367-90a1-69fbf9a1f2a3)
