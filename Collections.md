@@ -3,6 +3,7 @@ Collections of color photographs taken using additive color screen processes (wi
 <P ALIGN=center><IMG SRC="https://github.com/user-attachments/assets/10da3bff-7848-4263-91b4-fe539f0a60b0" WIDTH="80%"><BR>Reconstructed image from Paget color negative</P>
 
  - [[Blog|https://www.amnh.org/research/research-library/library-news/paget-plate]]
+ - [[Catalog|https://digitalcollections.amnh.org/CS.aspx?VP3=DamView&VBID=2URMLBIQ8I4&SMLS=1&RW=1440&RH=798]]
 
 # Matson (G. Eric and Edith) Photograph Collection
 
