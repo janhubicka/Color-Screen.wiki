@@ -211,3 +211,44 @@ Same as above but scale by relative patch sizes
 <P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/581cba92-9021-4de3-ba97-00dea424cff5" WIDTH="50%"></P>
 
 Try to perform demosaicing which works without knowledge of the screen (and can be applied to Autochrome, for example).
+
+== Color models
+Result of some rendering modes (such as interpoalted) is an RGB image in the color space of the color process used to take the photogrpah. In order to display it correctly, it is necessary to convert it to modern color space (such as sRGB, ProphotoRGB or XYZ). Color models define how colors are converted. The following are available
+
+=== none
+Perform no color transformations.  Useful for debugging
+
+=== red, green, blue
+Shown red, green or blue separation
+
+=== Wall max separation
+<P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/c499902c-3381-4e29-b238-94bad7a54e75"></P>
+Use colors that are best separating human vision according to book: Wall EJ. Practical color photography. American Photographic Publishing Company; 1922.
+
+"We may, therefore, say that there are three fundamental or primary colors in the spectrum, by the admixture of which we
+ can form all intermediate colors and white. The positions of these fundamental colors are shown by the
+heavy vertical lines R. G. B,, in Fig. 3, and the curves show how the intermediate colors are formed. It will
+be seen from the diagram that the fundamental red is at about 6700, and this excites but the one sensation;
+but the green at 5180 not only excites the green-sensitive nerve fibril but also the red and the while the blue
+blue,at 4600 excites the green and red also, though but slightly."
+
+This is interpreted as xy values
+
+ - red: 0.7319933,0.2680067 (670nm)
+ - green: 0.059325533,0.829425776 (518nm)
+ - blue: 0.143960396, 0.02970297 (460nm)
+
+=== paget
+RGB values which looked good for early set of scans of paget plates available.  This setting will be replaced by better one once paged color dyes are understood
+
+ - red: 0.674, 0.325
+ - green:  0.059325533,0.829425776
+ - blue: 0.143960396, 0.02970297
+
+=== Miethe_Goerz_reconstructed_by_Wagner
+Colors used in Goertz projector (designed by Miethe) as reconstructed by Jens Wagner in his Phd Thesis.
+
+
+ - red: 0.674, 0.325
+ - green:  0.059325533,0.829425776
+ - blue: 0.143960396, 0.02970297
