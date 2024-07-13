@@ -288,7 +288,7 @@ Data can be exported using `colorscreen lab save-dyes wratten-red.dat wratten-bl
 ### dufaycolor_reseau_by_dufaycolor_manual
 Spectra based on charts in the Dufaycolor manual. Those are clearly not realistic.
 <P ALIGN="center">
-<IMG SRC="https://github.com/user-attachments/assets/6c4dbf58-a749-4b81-bf24-8e73c53359c4" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/f99020e9-378b-408b-906d-716fb4df8626" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/5797d709-1cc6-43e6-9c55-4d4b96279017" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/a4bb44cc-bbbb-4b62-97ed-34480b53ae5b" WIDTH="30%">
 </P>
