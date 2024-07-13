@@ -8,7 +8,7 @@ Collections of color photographs taken using additive color screen processes (wi
 Approximately 180 Finlay color negatives. Most photographs were taken during the trip to source of Nille in 1936. However there are also later photographs from Petra and Betlehem.
 Collection was digitized by the Library of Congress in a quality which allows digital color reconstruction. 
 <P align="center">
-<IMG SRC="https://github.com/user-attachments/assets/e82d93c9-f1cc-4c65-b430-51fb6c9dd317" WIDTH="30%"><BR>
+<IMG SRC="https://github.com/user-attachments/assets/e82d93c9-f1cc-4c65-b430-51fb6c9dd317" WIDTH="60%"><BR>
 </P>
 
  - [[Collection home page|https://www.loc.gov/collections/american-colony-in-jerusalem/about-this-collection/]]
