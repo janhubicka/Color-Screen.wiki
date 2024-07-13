@@ -12,7 +12,7 @@ Original and reconstructed Dufaycolor photograph. Scan available online, see [[A
 Expedition 1916–1917 in collection the American Museum of Natural History. Collection is digitized.
 <P ALIGN=center><IMG SRC="https://github.com/user-attachments/assets/10da3bff-7848-4263-91b4-fe539f0a60b0" WIDTH="80%"><BR>Reconstructed image from Paget color negative</P>
 
- - [[Blog|https://www.amnh.org/research/research-library/library-news/paget-plate]]
+ - [[Blog|https://www.amnh.org/research/research-library/library-news/paget-plate]] by Kendra Meyer who discovered Paget plates in this wonderful collection
  - [[Catalog|https://digitalcollections.amnh.org/CS.aspx?VP3=DamView&VBID=2URMLBIQ8I4&SMLS=1&RW=1440&RH=798]]
  - AMNH Library authority record: <a href="http://data.library.amnh.org/archives-authorities/id/amnhc_2000135" target="_blank">Asiatic Zoölogical Expedition (1st : 1916-1917) 
 
