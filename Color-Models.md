@@ -1,6 +1,10 @@
 # Color models
 Result of some rendering modes (such as interpolated) is an RGB image in the color space of the color process used to take the photogrpah. In order to display it correctly, it is necessary to convert it to modern color space (such as sRGB, ProphotoRGB or XYZ). Color models define how colors are converted. We intensively seek for any published data on colors and spectra measurements of original or aged dyes used by individual color processes supported.
 
+Color models are either bases on XYZ (or xy or xyY) values of the primaries or they use spectra measurement. If spectra is available, then it is possible to accurately simulate different types of backlight. Early color photographs were usually viewed with daylight or projected using Tungsten light.
+
+For Dufaycolor there is also mode which attempts to restore original colors of the screen based on simulated reaction of the film using given set of dyes in the color screen filter.
+
 ### none
 Perform no color transformations.  Useful for debugging
 
