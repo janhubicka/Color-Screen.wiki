@@ -1,10 +1,10 @@
 Collections of color photographs taken using additive color screen processes (with an exception of collections of autochromes) are quite hard to find. we plan to maintain a list of such collections. If you know of additional ones, please **write to Jan Hubička** <honza.hubicka@gmail.com>.
 
-# Small collection at Šechtl and Voseček museum of photography
-While working on Color-Screen Jan Hubička collected several examples of Paget and Dufaycolor photographs and Paget taking/viewing screens by Ebay purchases. Mark Jacobs kindly donated Finlaycolor taking screens. The main purpose of this small collection is research and we will be happy to share any scientific data (such as scans and measurements) with others. If justified, we can also borrow samples, for example, to test digitization setup before working with more valuable originals
+# Small collection at Šechtl & Voseček Museum of photography
+While working on Color-Screen Jan Hubička collected several examples of Paget, Autochrome, Filmcolor and Dufaycolor photographs as well as Paget taking/viewing screens by Ebay purchases. Mark Jacobs kindly donated Finlaycolor taking screens. The main purpose of this small collection, stored at [Šechtl & Voseček Museum of Photography](https://sechtl-vosecek.ucw.cz/en/) is research and we will be happy to share any scientific data (such as scans and measurements) with others. If justified, we can also borrow samples, for example, to test digitization setup before working with more valuable originals. We would greatly appreciate any donations to our set of examples, so we can extend our work to new processes.
 <P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/3257b34e-71e1-4de3-92b0-6fc8a28c4e96" WIDTH="40%">
 <IMG SRC="https://github.com/user-attachments/assets/dacbe8d8-7ed9-4a2b-a752-f4cb8c8b6ed7" WIDTH="40%"><BR>
-Original and reconstructed Dufaycolor photograph
+Original and reconstructed Dufaycolor photograph. Scan available online, see [[Available scans of color screen processes]]
 </P>
 
 # Yvette Borup's Paget plates from the first Asiatic Zoological Expedition 1916-1917 (National Museum of Natural History)
