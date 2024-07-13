@@ -281,6 +281,8 @@ Colors based on spectrum of Wratten filters as published by Kodak "Wratten light
 <IMG SRC="https://github.com/user-attachments/assets/d5f1e327-2aa3-40c1-92ab-2b756514313d" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/22ff2e1e-b323-440a-9aa1-34228e452df7" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/cf3918ec-f13a-4ded-9536-1085556c4c18" WIDTH="30%">
+<BR>
+Digitized data based on published table
 </P>
 
 Data can be exported using `colorscreen lab save-dyes wratten-red.dat wratten-blue.dat wratten-green.dat wratten_25_58_47_kodak_1945`.
@@ -290,10 +292,13 @@ Spectra based on charts in the Dufaycolor manual. Those are clearly not realisti
 
 <P ALIGN="center">
 <IMG SRC="https://github.com/user-attachments/assets/fd192018-8436-47ad-992f-e72674d3efe1" WIDTH="30%">
-<NR>
+<BR>
+Published chart
+<BR>
 <IMG SRC="https://github.com/user-attachments/assets/f99020e9-378b-408b-906d-716fb4df8626" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/5797d709-1cc6-43e6-9c55-4d4b96279017" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/a4bb44cc-bbbb-4b62-97ed-34480b53ae5b" WIDTH="30%">
+<BR>Digitized data
 </P>
 
 ### dufaycolor_reseau_by_color_cinematography_xyY
@@ -319,10 +324,13 @@ Colors based on dominating wavelength data in the table discussed above
 
 <P ALIGN="center">
 <IMG SRC="https://github.com/user-attachments/assets/d44fe0be-3e0a-4a78-bc86-b94c304b8cfb" WIDTH="30%">
-<NR>
+Published chart
+<BR>
 <IMG SRC="https://github.com/user-attachments/assets/929e1a88-a546-4cf8-baa6-639989905d37" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/12d5556b-f216-4239-8dac-e4877bede7e2" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/08570f41-7b48-41f0-8da3-e7f90d31a8e1" WIDTH="30%">
+<BR>
+Digitized data
 </P>
 Spectrum published in Cornwell-Clyne, Adrian (1951) Colour Cinematography. Third. Champman & Hall. Available at:https://archive.org/details/dli.ministry.11295.
 
