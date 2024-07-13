@@ -76,3 +76,7 @@ Museum Group catalogue. The collection contains also lecture notes and negatives
 # Private collection of Mark Jacobs
 Private collection of Mark Jacobs, while focused on Autochrome, contains examples of
 transparencies by Joly, Paget, Finlay, Dioptichrome and Dufay color screens.
+
+# Private collection of High Tift
+
+# Private collection of Dan Smith
