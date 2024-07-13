@@ -26,7 +26,7 @@ Our tool can:
  - [[Rendering Algorithms]]: Description of Color-Screen's rendering pipeline and main parameters
  - [[Supported Processes]]: List of supported processes
  - [[Collections]]: Known collections of additive color screen processes around the world
- - [[Available scans of color screen processes]]: List of scans available in good enough resolution so Color-Screen can be applied to.
+ - [[Available scans of color screen processes]]: List of scans available online Color-Screen can be applied to.
  - [[Digitization]]: Guidelines for digitizing additive color processes
  - Color-Screen documentation
    - [[colorscreen]]: Using the command line utility
