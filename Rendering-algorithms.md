@@ -25,9 +25,9 @@
     <IMG SRC="https://user-images.githubusercontent.com/46065755/194571187-c51c632c-2705-4f76-a47f-ecb7eb451cd7.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="10%"></td>
 </tr>
 <tr>
- <Td align=center width="30%"><A HREF="#Linearization">Linearization</A> and <A HREF="#Inverting-negative-to-positive">inverting negative to positive</A><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675074-abed2a47-65c4-43ce-bf9d-1fd5b749b9b0.svg" ALT="⇘" WIDTH="12%"></td>
- <td align=center width="30%"><A HREF="#Linearization">Linearization</A><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="10%"></td>
- <td align=center width="30%"><A HREF="#Linearization">Linearization</A> and <A HREF="#channel-mixing">channel mixing</A><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675073-ac66e5a6-f37b-4438-8fad-7fc876cd15dc.svg" ALT="⇙" WIDTH="12%"></td>
+ <Td align=center width="30%"><A HREF="https://github.com/janhubicka/Color-Screen/wiki/Rendering-Algorithms%3A-Linearization">Linearization</A> and <A HREF="https://github.com/janhubicka/Color-Screen/wiki/Rendering-algorithms%3A-Inverting-negative-to-positive">inverting negative to positive</A><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675074-abed2a47-65c4-43ce-bf9d-1fd5b749b9b0.svg" ALT="⇘" WIDTH="12%"></td>
+ <td align=center width="30%"><A HREF="https://github.com/janhubicka/Color-Screen/wiki/Rendering-Algorithms%3A-Linearization">Linearization</A><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="10%"></td>
+ <td align=center width="30%"><A HREF="https://github.com/janhubicka/Color-Screen/wiki/Rendering-Algorithms%3A-Linearization">Linearization</A> and <A HREF="https://github.com/janhubicka/Color-Screen/wiki/Rendering-algorithms%3A-Channel-mixing">channel mixing</A><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675073-ac66e5a6-f37b-4438-8fad-7fc876cd15dc.svg" ALT="⇙" WIDTH="12%"></td>
 </tr>
 
 <TR>
@@ -37,7 +37,7 @@
  <TD align=center colspan=3><A HREF="https://github.com/janhubicka/Color-Screen/wiki/Rendering-algorithms:-Viewing-screen-alignmnet">Viewing screen alignment</A><BR><IMG WIDTH="20%" SRC="https://user-images.githubusercontent.com/46065755/194575671-9b00f17e-02ce-4fc6-b249-3fd9f7b7a640.png"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
- <TD align=center colspan=3>linear RGB image with viewing screen<BR>(see <A HREF="#viewing-screen-supereposition">viewing screen superposition</A>)<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194576567-97210db7-4f5b-4a22-b10b-3fa3e233b364.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
+ <TD align=center colspan=3>linear RGB image with viewing screen<BR>(see <A HREF="https://github.com/janhubicka/Color-Screen/wiki/Rendering-algorithms%3A-Viewing-screen-superposition">viewing screen superposition</A>)<BR><IMG WIDTH="30%" SRC="https://user-images.githubusercontent.com/46065755/194576567-97210db7-4f5b-4a22-b10b-3fa3e233b364.jpg"><BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
 </TR>
 <TR>
  <TD align=center colspan=3>Determining luminosity of each color patch (optional)<BR><IMG src="https://user-images.githubusercontent.com/46065755/194675070-b3fddb16-9b34-4092-a7cc-083fcd03ef9a.svg" ALT="⇓" WIDTH="4%"></TD>
