@@ -24,8 +24,6 @@ Our tool can:
    - [[Color-Screen version 1.0, release candidate 2|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/colorscreen-1.0rc2-win64.zip]] (Windows binary)
 ## Table of contents
  - [[Rendering Algorithms]]: Description of Color-Screen's rendering pipeline and main parameters
-   - [[Color models]]: Multiple ways we model dyes of the given color process
-   - [[Rendering modes]]: Possible ways of rendering final image
  - [[Supported Processes]]: List of supported processes
  - [[Collections]]: Known collections of additive color screen processes around the world
  - [[Available scans of color screen processes]]: List of scans available in good enough resolution so Color-Screen can be applied to.
