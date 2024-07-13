@@ -114,8 +114,8 @@ Colors based on dominating wavelength data in the table discussed above
 Published chart
 <BR>
 <IMG SRC="https://github.com/user-attachments/assets/929e1a88-a546-4cf8-baa6-639989905d37" WIDTH="30%">
-<IMG SRC="https://github.com/user-attachments/assets/12d5556b-f216-4239-8dac-e4877bede7e2" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/08570f41-7b48-41f0-8da3-e7f90d31a8e1" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/12d5556b-f216-4239-8dac-e4877bede7e2" WIDTH="30%">
 <BR>
 Digitized data
 </P>
