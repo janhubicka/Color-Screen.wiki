@@ -26,15 +26,19 @@ We are eager to connect with other researchers in this area to collaborate on di
 
 If you have a collection of early color photographs, or know of researchers or photographers working in this field, or are interested in anything related to this area we'd love to hear from you. Our goal is to build a comprehensive set of tools that will make these unique pieces of history accessible to everyone.  Please do not hesitate to write to Jan Hubička [honza.hubicka@gmail.com](mailto:honza.hubicka@gmail.com).
 
+## News
+
+ - 2024, July 14: Color-Screen 1.0 released
+
 ## Software packages
 
  - [[ColorScreenGUI|https://gitlab.mff.cuni.cz/kimroval/digital-coloring]]: Java based GUI
-   - [[Development snapshot built for Windows|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/Color-Screen-GUI-windows.zip]] (requires recent 64bit Java runtime)
-   - [[Development snapshot built for MacOS (untested)|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/Color-Screen-GUI-macos.zip.zip]]
+   - [[Development snapshot built for Windows|https://github.com/janhubicka/Color-Screen/releases/download/v1.0/Color-Screen-GUI-snapshot-win64.zip]] (requires recent 64bit Java runtime)
+   - [[Development snapshot built for MacOS (untested)|https://github.com/janhubicka/Color-Screen/releases/download/v1.0/Color-Screen-1.0-MacOS-aarch64.zip]]
  - [[colorscreen|https://github.com/janhubicka/Color-Screen]]: Library, command line utility and a legacy GTK2 based GUI
-   - [[Color-Screen version 1.0, release candidate 2|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/colorscreen-1.0rc2-src.tar.gz]] (source code)
-   - [[Color-Screen version 1.0, release candidate 2|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/colorscreen-1.0rc2-macos.zip]] (MacOS binary, untested)
-   - [[Color-Screen version 1.0, release candidate 2|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/colorscreen-1.0rc2-windows.zip]] (Windows binary)
+   - [[Color-Screen version 1.0|https://github.com/janhubicka/Color-Screen/releases/download/v1.0/Color-Screen-1.0-sources.tar.gz]] (source code)
+   - [[Color-Screen version 1.0|https://github.com/janhubicka/Color-Screen/releases/download/v1.0/Color-Screen-1.0-MacOS-aarch64.zip]] (MacOS binary, untested)
+   - [[Color-Screen version 1.0|https://github.com/janhubicka/Color-Screen/releases/download/v1.0/Color-Screen-1.0-win64.zip]] (Windows binary)
 ## Table of contents
  - [[Rendering Algorithms]]: Description of Color-Screen's rendering pipeline and main parameters
  - [[Supported Processes]]: List of supported processes
