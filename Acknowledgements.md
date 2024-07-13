@@ -19,3 +19,5 @@ we would like to thank to:
  - **Alan Griffiths**: For his work on [Luminous-lint](https://www.luminous-lint.com/app/home/) and other efforts to get people in this area connected.
  - **Gawain Weaver** (photograph conservator): For sharing with us data on color screens
  - **Bob McKendry**, Australian War Memorial: For collaboration on Paget plates by Frank Hurley
+ - **Alice Plutino**, Department of Media Studies, Universiteit van Amsterdam: For discussion on separating subtractive color processes
+ - **Silvie Pénichon**, Art institute in Chicago: For discussions on the early color
