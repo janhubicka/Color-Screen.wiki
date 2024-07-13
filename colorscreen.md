@@ -87,4 +87,11 @@ If original is scanned in multiple tiles and contains color screen (so auto-dete
 
 Showing that there are 4 tiles. They must be ordered from left to right; top to bottom.
 
-       
+        $ colorscreen stitch --out example.csprj  Jan\ Dufay\ Test_Tile0?.eip   --ncols 2
+        Stitching:
+          Jan Dufay Test_Tile01.eip  Jan Dufay Test_Tile02.eip
+          Jan Dufay Test_Tile03.eip  Jan Dufay Test_Tile04.eip
+        ....
+
+Stitch command performs auto-detection on each tile and then stitches them together. For that it uses external tool `cpfind` which is part of `hugin` panorama tool and must be on a search path. If successful `example.csprj` is produces which contains geometry information of all tiles. Csprj files (Color-Screen stitch projects) can be used as images for GUI and `colorscreen render`. Rendering produces located tiles which then can be blended by standard blending tool. We have good experience with multiblend https://horman.net/multiblend/.
+
