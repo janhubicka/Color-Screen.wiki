@@ -65,7 +65,9 @@ Auto-detected levels
         solver_point: 52.556889 14.603731 -81.000000 44.000000 green
         ...
 
-Points mapping scan coordinates (first pair of values representing x,y) to screen coordinates (second pair of values) and color of corresponding color path color (`green`). This can be later used to re-compute geometry parameters
+Points mapping scan coordinates (first pair of values representing x,y) to screen coordinates (second pair of values) and color of corresponding color path color (`green`). This can be later used to re-compute geometry parameters.
+
+Mode parameters specifies one of [[Rendering modes]].
 
 
 ### Rendering final image
