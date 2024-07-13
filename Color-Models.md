@@ -168,5 +168,4 @@ Published chart (better scan would be greatly appreciated)
 <BR>
 Digitized data
 </P>
-
-![reseau-screen-photography-its-matherials-and-processes](https://github.com/user-attachments/assets/da6f2b27-3164-4367-90a1-69fbf9a1f2a3)
+Spectrum published in C. B. Neblette:  texts Photography, its materials and processes 1952
