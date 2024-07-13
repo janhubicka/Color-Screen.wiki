@@ -8,8 +8,7 @@ Main commands of `colorscreen` are `render`, `autodetect`, `analyze-backlight`, 
 
 ### Auto-detecting geometry
 
-For scans of originals with their original viewing filter attached it is possible to use Color-Screen auto-detection to obtain screen registration.  This can be tested by downloading sample crop form [[
-Available scans of color screen processes]]. To obtain a registraion use
+For scans of originals with their original viewing filter attached it is possible to use Color-Screen auto-detection to obtain screen registration.  This can be tested by downloading sample crop form [[Available scans of color screen processes]]. To obtain a registraion use
 
     colorscreen autodetect sample-sm.tif sample-sm.par --gamma 1.0 --verbose --scanner-type horisontally-moving-lens
 
@@ -45,7 +44,7 @@ Perspective transformation of the original: the distance of lens center from ori
 
         lens_warp_rectilinear: 1 0.999598 0.000344201 -0.00301265 0.00307031 0 0 0.99995 0.587097
 
-Lens warp specification accoring to DNG standard
+Lens warp specification according to DNG standard
 
         mesh: yes
 
