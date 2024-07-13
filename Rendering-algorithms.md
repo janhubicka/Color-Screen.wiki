@@ -1,7 +1,13 @@
 # Rendering algorithms
- - [[Rendering algorithms: Linearization]]
-
+ - [[Rendering algorithms: Linearization]]:
    Gamma, backlight correction, scanner exposure and dark point compensation
+ - [[Rendering algorithms: Determining luminosity of each color patch]]
+ - [[Rendering algorithms: Viewing screen superposition]]
+ - [[Rendering Modes]]:
+   Different algorithms used to render the image
+ - [[Color models]]:
+   Different models of colors of dyes of the original process
+   
 
 # Rendering pipeline for processes with regular screens
 
@@ -118,5 +124,10 @@ The algorithm uses `screen_blur` to estimate loss of saturation caused by the re
 ### Fast data collection
 Center of every color patch is identified and the luminosity is given using the bicubic interpolation. This is useful especially for very low resolution scans where there are too few pixels corresponding to a given patch.
 
+## Rendering modes
+See separate page [[Rendering modes]
 
+
+## Color models
+See separate page [[Color modes]
 
