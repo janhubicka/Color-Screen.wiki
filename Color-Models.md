@@ -182,6 +182,7 @@ Spectrum published in C. B. Neblette:  texts Photography, its materials and proc
 <IMG SRC="https://github.com/user-attachments/assets/10f5a929-5cba-444e-aec5-9809ff20f0e8"><BR>
 <IMG SRC="https://github.com/user-attachments/assets/c3b63718-320b-4cc9-83f8-ce9741413f5a"><BR>
 </P>
+
 Measurements of spectra aged Dufaycolor, Spicer-Dufay and Cinecolor dyes by Giorgio Trumpy, funded by [ERC Advanced Grant FilmColors](https://www.film.uzh.ch/en/research/projects/verbund/ERC-Advanced-Grant-FilmColors.html) . See https://filmcolors.org/timeline-entry/1257/
 
 ## autochrome_Casella_Tsukada
