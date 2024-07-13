@@ -78,3 +78,13 @@ The result is as follows:
 <P ALIGN=center><IMG SRC="https://github.com/user-attachments/assets/ec2113ac-095a-473b-8a1f-bcaf1613e568" WIDTH="50%"></P>
 
 **Future improvement**: The extra border is automatically added so highly deformed scans are rendered in full. For scans of full-sized originals the border is relatively small, but in cropped example it becomes distrubing. Future versions of `colorscreen` will determine the dimensions more carefully.
+
+## Stitching images
+If original is scanned in multiple tiles and contains color screen (so auto-detection can be applied), it is possible to stitch it automatically using `colorscreen stitch`. In our example we have tiles
+
+        $ ls *.eip
+        Jan Dufay Test_Tile01.eip  Jan Dufay Test_Tile02.eip  Jan Dufay Test_Tile03.eip  Jan Dufay Test_Tile04.eip
+
+Showing that there are 4 tiles. They must be ordered from left to right; top to bottom.
+
+       
