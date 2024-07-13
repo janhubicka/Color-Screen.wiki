@@ -44,3 +44,4 @@ If you have a collection of early color photographs, or know of researchers or p
  - Color-Screen documentation
    - [[colorscreen]]: Using the command line utility
  - [[Publications]]
+ - [[Acknowledgements]]: Our project would not be possible without large set of geneours collaborators across the world.
