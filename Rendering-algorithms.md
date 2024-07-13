@@ -150,7 +150,7 @@ Compares output of `interpolated profiled original` with the `interpolated` rend
 
 ## preview grid  (requires registered regular screen)
 <P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/ac9e6433-5375-41d7-9a5c-0f9d22615b76" WIDTH="50%"></P>
-
+<P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/e7287353-0537-4926-a275-dad39fcda6ea" WIDTH="50%"></P>
 Shows a grid representing placement of the screen. Useful for manual fine-tuning of the screen alignment.
 
 ## realistic  (requires registered regular screen)
@@ -185,10 +185,14 @@ For automatic screen discovery typical scanner response to red, green and blue p
 
 ## normalized color (requires color scan)
 <P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/55ebe019-6063-4e85-97fd-bed41230f0d8" WIDTH="50%"></P>
+<P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/b8b7f46f-4ea0-40e7-a5b3-d78dfa83146c" WIDTH="50%"></P>
+
 Normalize all colors to the same desnity. If scan is correctly analysed, this should make the photograph disappear and keep only the color screen
 
 ## screen color (requires color scan)
 <P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/9ceea3cc-c308-4b8a-afe2-7f931d3bd1b7" WIDTH="50%"></P>
+<P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/d137e1ef-fd95-4c6f-8075-95eed164efe4" WIDTH="50%"></P>
+
 Shows result of analysis which is trying to classify every pixel to one of 4 categories (red, green, blue and unknown)
 
 ## realistic with screen detection (requires color scan)
