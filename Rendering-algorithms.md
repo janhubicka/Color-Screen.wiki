@@ -286,9 +286,19 @@ Colors based on spectrum of Wratten filters as published by Kodak "Wratten light
 Data can be exported using `colorscreen lab save-dyes wratten-red.dat wratten-blue.dat wratten-green.dat wratten_25_58_47_kodak_1945`.
 
 ### dufaycolor_reseau_by_dufaycolor_manual
-Spectra based on charts in the Dufaycolor manual. Those are clearly not realistic.
+Spectra based on charts in the Dufaycolor manual. Those are clearly not realistic, but represents the intended sensitivity of the film.
 <P ALIGN="center">
 <IMG SRC="https://github.com/user-attachments/assets/f99020e9-378b-408b-906d-716fb4df8626" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/5797d709-1cc6-43e6-9c55-4d4b96279017" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/a4bb44cc-bbbb-4b62-97ed-34480b53ae5b" WIDTH="30%">
 </P>
+
+### dufaycolor_reseau_by_color_cinematography_xyY
+xyY specification of Dufaycolor manual in Cornwell-Clyne, Adrian (1951) Colour Cinematography. Third. Champman & Hall. Available at:https://archive.org/details/dli.ministry.11295.
+
+Table is:
+ - red: 0.633, 0.365, 0.177, Dominating wavelength 601.7
+ - green: 0.233, 0.647, 0.43, Dominating wavelength 549.6
+ - blue: 0.140, 0.089, 0.037, Dominating wavelength 466.0
+
+We believe the table is faulty since the dominating values does not correspond to the xyY values specified. Also it makes the overall reseau filter to look green.
