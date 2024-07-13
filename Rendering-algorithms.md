@@ -273,3 +273,6 @@ These are XYZ values
  - red: 0.3038, 0.1425, 0.0001
  - green: 0.0891, 0.2451, 0.0219
  - blue: 0.0862, 0.0240, 0.4730
+
+### Wratten_25_58_47_spectra
+Colors based on spectrum of Wratten filters as published by Kodak "Wratten light color filters, 1945 edition.". Those are tables XYZ values above are based on. Advantage of having full spectrum is that colors can be viewed with different backlights
