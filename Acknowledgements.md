@@ -13,7 +13,9 @@ we would like to thank to:
  - **Geoffrey Barker**, **Scott Wajon**, **Russell Perkings**, State Library of New South Wales: For collaboration on color reconstruction of Frank Hurley's photographs and the State Library of New South Wales
  - **Lynn Brooks**, **Micah Messenheimer**, **Phil Mitchell**, **Helena Zinkham**, **Thomas Rieger**, Library of Congress: For kind collaboration on color reconstructions of the American Colony
  - **Alain Schiebli**: For discussions on digitizing autochromes back in 2007
- - **Ladislav Bezděk**, Martin Frouz, Národní památkový ústav: For work on the first publication
+ - **Ladislav Bezděk**, **Martin Frouz**, Národní památkový ústav: For work on the first publication in book Živý Film (Czech language only)
  - **Victor Gerasimov**: For scans of Paget plates from Bulgaria
  - **High Tift**, **Dan Smith**: For discussions of their collections of early color photography and sharing their expertise in the area
  - **Alan Griffiths**: For his work on [Luminous-lint](https://www.luminous-lint.com/app/home/) and other efforts to get people in this area connected.
+ - **Gawain Weaver** (photograph conservator): For sharing with us data on color screens
+ - **Bob McKendry**, Australian War Memorial: For collaboration on Paget plates by Frank Hurley
