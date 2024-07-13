@@ -280,7 +280,7 @@ Colors based on spectrum of Wratten filters as published by Kodak "Wratten light
 <P ALIGN="center">
 <IMG SRC="https://github.com/user-attachments/assets/d5f1e327-2aa3-40c1-92ab-2b756514313d" WIDTH="30%">
 <IMG SRC="https://github.com/user-attachments/assets/22ff2e1e-b323-440a-9aa1-34228e452df7" WIDTH="30%">
-<IMG SRC="https://github.com/user-attachments/assets/6e70ccdd-8938-4b1e-b39f-59bcf5eca83b" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/cf3918ec-f13a-4ded-9536-1085556c4c18" WIDTH="30%">
 </P>
 
 Data can be exported using `colorscreen lab save-dyes wratten-red.dat wratten-blue.dat wratten-green.dat wratten_25_58_47_kodak_1945`.
