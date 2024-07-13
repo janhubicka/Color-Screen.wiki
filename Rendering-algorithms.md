@@ -162,35 +162,46 @@ digital form. Because scans are not sharp, realistic renderings are always somew
 
 Use demosaicing algoirthm to eliminate the color noise.
 
-## predictive  (requires registered regular screen)
+## interpolated predictive  (requires registered regular screen)
+![rendered-sample-sm-interpolated-predictive](https://github.com/user-attachments/assets/0be9468a-0233-4d24-872c-02c272e26533)
 Demosaic the image but try to preserve details smaller than one patch.
 
 ## combined  (requires registered regular screen)
+![rendered-sample-sm-interpolated-combined](https://github.com/user-attachments/assets/ca95f827-80f8-4074-845d-1f79d831b5e9)
 Demosaic the image to obtain color channel and then combine it with the black and white channel keeping the regular grid.  This mode is not particularly useful and may be removed in future releases
 
 ## fast  (requires registered regular screen)
+![rendered-sample-sm-fast](https://github.com/user-attachments/assets/1b0036af-54e1-4f69-882c-aebfb2599119)
 Render one pixel per color screen cycle.  This is useful for fast previews, but it is blocky and not very acurate.
 
 ## extra
-Optinal off-tree rendering algorithm
+Optional off-tree rendering algorithm
 
 ## adjusted color (requires color scan)
+![rendered-sample-sm-detected-adjusted-color](https://github.com/user-attachments/assets/2b20893e-4404-466a-aa41-ae925d5ba6b9)
 For automatic screen discovery typical scanner response to red, green and blue patch is determined.  This mode turns those color to sRGB red, green and blue making it easy to see if the colors are set correctly
 
 ## normalized color (requires color scan)
+![rendered-sample-sm-detected-normalized-color](https://github.com/user-attachments/assets/55ebe019-6063-4e85-97fd-bed41230f0d8)
 Normalize all colors to the same desnity. If scan is correctly analysed, this should make the photograph disappear and keep only the color screen
 
-## pixel colors (requires color scan)
+## screen color (requires color scan)
+![rendered-sample-sm-detected-screen-color](https://github.com/user-attachments/assets/9ceea3cc-c308-4b8a-afe2-7f931d3bd1b7)
 Shows result of analysis which is trying to classify every pixel to one of 4 categories (red, green, blue and unknown)
 
 ## realistic with screen detection (requires color scan)
-Equivalent of the realistic rendering described above but making use of the pixel color analysis
+![rendered-sample-sm-detected-realistic](https://github.com/user-attachments/assets/6f4ff8c2-6d66-4042-9183-75c73bf478b8)
+Equivalent of the realistic rendering described above but making use of the pixel color analysis.
 
 ## screen detection nearest
+![rendered-sample-sm-detected-interpolated](https://github.com/user-attachments/assets/23d59ec8-9c71-4533-b5bf-0f6ce59729dd)
 Use pixel color analysis and very roughtly demosaic by always using density of closest patch of given color
 
 ## screen detection nearest scaled
+![rendered-sample-sm-detected-interpolated-scaled](https://github.com/user-attachments/assets/5e6d4802-3f45-487d-8a79-58d7162dc663)
 Same as above but scale by relative patch sizes
 
 ## screen detection with relaxation
+![rendered-sample-sm-detected-relaxation-scaled](https://github.com/user-attachments/assets/581cba92-9021-4de3-ba97-00dea424cff5)
+
 Try to perform demosaicing which works without knowledge of the screen (and can be applied to Autochrome, for example).
