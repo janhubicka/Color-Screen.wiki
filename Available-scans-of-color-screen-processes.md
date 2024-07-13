@@ -6,3 +6,4 @@ Here is a list of digitized color screen processes on which the Color-Screen pro
 <P ALIGN="center"><IMG WIDTH="80%" SRC="https://github.com/user-attachments/assets/881e5728-7760-47a8-8675-d000e7a79b8b"></P>
 
  - [small crop (9.4MB) of Dufaycolor scanned on 4000DPI including infrared data on Nikon Coolscan 9000ED](http://sechtl-vosecek.ucw.cz/Color-Screen-samples/sample-sm.tif) This sample used used in [[Rendering modes]] section with [this parameter file](http://sechtl-vosecek.ucw.cz/Color-Screen-samples/sample-sm.par) which is a result of auto-detection. It is a RAW scan with gamma 1.0 produced using [Vuescan](https://www.hamrick.com/) software. See also [[Digitization]] section.
+<P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/0fb8cb07-359e-4712-9ac6-85bfc73f688d" WIDTH="50%"></P>
