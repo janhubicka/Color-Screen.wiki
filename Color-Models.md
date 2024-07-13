@@ -169,3 +169,22 @@ Published chart (better scan would be greatly appreciated)
 Digitized data
 </P>
 Spectrum published in C. B. Neblette:  texts Photography, its materials and processes 1952
+
+## dufaycolor_NSMM_Bradford_11948
+## dufaycolor_NSMM_Bradford_11951
+## dufaycolor_NSMM_Bradford_11960
+## dufaycolor_NSMM_Bradford_11967
+## spicer_dufay_NSMM_Bradford_12075
+## cinecolor_koshofer
+
+<P ALIGN="center">
+<IMG SRC="https://github.com/user-attachments/assets/b4259a1e-29fc-4ea0-9c45-9ba4a4be5d59"><BR>
+<IMG SRC="https://github.com/user-attachments/assets/10f5a929-5cba-444e-aec5-9809ff20f0e8"><BR>
+<IMG SRC="https://github.com/user-attachments/assets/c3b63718-320b-4cc9-83f8-ce9741413f5a"><BR>
+</P>
+Measurements of spectra aged Dufaycolor, Spicer-Dufay and Cinecolor dyes by Giorgio Trumpy. https://filmcolors.org/timeline-entry/1257/
+
+
+
+## autochrome_Casella_Tsukada
+Colors
