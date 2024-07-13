@@ -16,4 +16,4 @@ we would like to thank to:
  - **Ladislav Bezděk**, Martin Frouz, Národní památkový ústav: For work on the first publication
  - **Victor Gerasimov**: For scans of Paget plates from Bulgaria
  - **High Tift**, **Dan Smith**: For discussions of their collections of early color photography and sharing their expertise in the area
- - **
+ - **Alan Griffiths**: For his work on [Luminous-lint](https://www.luminous-lint.com/app/home/) and other efforts to get people in this area connected.
