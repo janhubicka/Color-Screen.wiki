@@ -105,29 +105,5 @@ Parameters are specified by hand using the GUI application. This gets laborious 
 
 Legacy scanners with moving sensor suffers from additional errors caused by inprecisions of the stepping motors. This is visible in final rendering and thus we need to implement compensation for this problem. Main question is how to set an user-interface which makes it possible to specify such corrections. We hope that after implementing image analysis we will be able to make this more automatic, too.
 
-## Viewing screen superposition
 
-Once mapping of viewing screen and scan coordinates is made, it is possible to simulate the superposition of viewing screen and transparency.
-This means that for every pixel of the input image the color of viewing screen is determined in RGB values that represents intensities of each color dye and these RGB values are multiplied by the luminosity of the pixel.
-
-Since scans nor viewing screens are perfectly sharp, parameter `screen_blur_radius` determine how much the simulated ideal screen should be blurred for this process.
-
-### Future plans
-For later algorithms it is very desirable to make screen blurring to match the blur caused by the combination of photographic emulsion and scanner, so it precisely match the blur of original viewing screen. Instead of simple `screen_blur_radius` we may implement bluring based on fourier transformation that takes an MTF curve of the system as parameter.
-
-## Determining luminosity of each color patch
-
-### Precise data collection
-This step is done by considering every pixel of the given color patch and computing weighted average where weights are given by screen blurring. Only pixels where given channel exceeds `collection_threshold` parameter are considered to be part of the patch.
-The algorithm uses `screen_blur` to estimate loss of saturation caused by the reduction of contrast of individual tiles and compensates for it. With correct `screen_blur` setting the value 0 of `collection_threshold` should give same results as slightly higher values (until the threshold is so large that no data is collected when the algorithm turns to fast mode). However since with lower values bigger increase of saturation is necessary, it yields to very visible artifacts around edges. Too large values of `collection_threshold` on the other hand may make image noisy.
-
-### Fast data collection
-Center of every color patch is identified and the luminosity is given using the bicubic interpolation. This is useful especially for very low resolution scans where there are too few pixels corresponding to a given patch.
-
-## Rendering modes
-See separate page [[Rendering modes]
-
-
-## Color models
-See separate page [[Color modes]
 
