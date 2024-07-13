@@ -68,13 +68,13 @@ Auto-detected levels
 
 Points mapping scan coordinates (first pair of values representing x,y) to screen coordinates (second pair of values) and color of corresponding color path color (`green`). This can be later used to re-compute geometry parameters.
 
-Mode parameters specifies one of [[Rendering modes]].
-
-
 ### Rendering restored and geometrically corrected image
 
         colorscreen render sample-sm.tif sample-sm.par --mode interpolated out.tif
 
-produces interpolated image into out.tif. The result is as follows:
+produces interpolated image into out.tif.  Mode parameters specifies one of [[Rendering modes]].
+
+The result is as follows:
 <P ALIGN=center><IMG SRC="https://github.com/user-attachments/assets/ec2113ac-095a-473b-8a1f-bcaf1613e568" WIDTH="50%"></P>
-The extra border is automatically added to account for possibility of highly deformed scans. For scans of full-sized originals the border is relatively small. Future versions of `colorscreen` will determine the dimensions more carefully.
+
+**Future improvement**: The extra border is automatically added so highly deformed scans are rendered in full. For scans of full-sized originals the border is relatively small, but in cropped example it becomes distrubing. Future versions of `colorscreen` will determine the dimensions more carefully.
