@@ -222,7 +222,7 @@ Perform no color transformations.  Useful for debugging
 Shown red, green or blue separation
 
 ### Wall max separation
-<P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/c499902c-3381-4e29-b238-94bad7a54e75"></P>
+<P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/c499902c-3381-4e29-b238-94bad7a54e75" WIDTH="50%"></P>
 Use colors that are best separating human vision according to book: Wall EJ. Practical color photography. American Photographic Publishing Company; 1922.
 
 "We may, therefore, say that there are three fundamental or primary colors in the spectrum, by the admixture of which we
