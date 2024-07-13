@@ -2,6 +2,8 @@
 
 `colorscreen` is a command line tool which can access most of Color-Screen functionality. `colorscreen --help` displays summary of supported commands.
 
+Main commands of `colorscreen` are `render`, `autodetect`, `analyze-backlight`, `stitch`, `finetune` and experimental commands `dump-lcc`, `dump-patch-density`, `lab`, `read-chemcad-spectra`
+
 ## Examples
 
 ### Auto-detecting geometry
