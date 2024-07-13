@@ -155,4 +155,22 @@ Digitized data
 Spectrum published in Collin, Giles: Color photography, Journal of society of dyers and colorist, 1952
 ### dufaycolor_reseau_by_collins_giles_spectra_correction
 "Camera profile" based on spectrum above.
+
+### dufaycolor_photography_its_materials_and_processes
+<P ALIGN="center">
+<IMG SRC="https://github.com/user-attachments/assets/da6f2b27-3164-4367-90a1-69fbf9a1f2a3" WIDTH="60%">
+<BR>
+Published chart (better scan would be greatly appreciated)
+<BR>
+<IMG SRC="https://github.com/user-attachments/assets/4a6b01a5-a2b9-4fc8-bc0c-414576c2e4e8" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/71bd8893-1e16-4690-99c0-e487ab3a6cad" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/f3f837e4-fbd4-4548-9820-11bcfca58139" WIDTH="30%">
+<BR>
+Digitized data
+</P>
+
 ![reseau-screen-photography-its-matherials-and-processes](https://github.com/user-attachments/assets/da6f2b27-3164-4367-90a1-69fbf9a1f2a3)
+
+![dufaycolor_photography_its_materials_and_processes-red](https://github.com/user-attachments/assets/4a6b01a5-a2b9-4fc8-bc0c-414576c2e4e8)
+![dufaycolor_photography_its_materials_and_processes-green](https://github.com/user-attachments/assets/71bd8893-1e16-4690-99c0-e487ab3a6cad)
+![dufaycolor_photography_its_materials_and_processes-blue](https://github.com/user-attachments/assets/f3f837e4-fbd4-4548-9820-11bcfca58139)
