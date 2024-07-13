@@ -24,7 +24,7 @@ Gamma is the gamma of the scan and it is important to specify it correctly for t
  - auto-optimize levels (brightness and dark point)
  - set color model to one fitting for the process (`dufaycolor_reseau_by_color_cinematography_spectra`)
 
-Looking into parameter file one can see the following autodetected values:
+Resulting file `sample-sm.par` can then be read by GUI and fine-tuned. It is stored in human-readable form and can also be edited by text editors.  The autodetected values in `sample-sm.par` autodetected are:
 
         screen_type: Dufay
 
