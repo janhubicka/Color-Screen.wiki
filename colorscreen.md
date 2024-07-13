@@ -73,4 +73,5 @@ Points mapping scan coordinates (first pair of values representing x,y) to scree
         colorscreen render sample-sm.tif sample-sm.par --mode interpolated out.tif
 
 produces interpolated image into out.tif. The result is as follows:
-<IMG SRC="https://github.com/user-attachments/assets/ec2113ac-095a-473b-8a1f-bcaf1613e568" WIDTH="50%">
+<P ALIGN=center><IMG SRC="https://github.com/user-attachments/assets/ec2113ac-095a-473b-8a1f-bcaf1613e568" WIDTH="50%"></P>
+The extra border is automatically added to account for possibility of highly deformed scans. For scans of full-sized originals the border is relatively small. Future versions of `colorscreen` will determine the dimensions more carefully.
