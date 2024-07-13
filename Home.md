@@ -29,7 +29,7 @@ If you have a collection of early color photographs, or know of researchers or p
 ## Software packages
 
  - [[ColorScreenGUI|https://gitlab.mff.cuni.cz/kimroval/digital-coloring]]: Java based GUI
-   - [[Development snapshot built for Windows|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/Color-Screen-GUI-windows.zip]]
+   - [[Development snapshot built for Windows|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/Color-Screen-GUI-windows.zip]] (requires recent 64bit Java runtime)
    - [[Development snapshot built for MacOS (untested)|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/Color-Screen-GUI-macos.zip.zip]]
  - [[colorscreen|https://github.com/janhubicka/Color-Screen]]: Library, command line utility and a legacy GTK2 based GUI
    - [[Color-Screen version 1.0, release candidate 2|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/colorscreen-1.0rc2-src.tar.gz]] (source code)
