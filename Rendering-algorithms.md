@@ -129,18 +129,28 @@ This mode passes data from the original scan to the output. It may correct geome
 `scanner_red`, `scanner_green`, `scanner_blur` parameters can be used to specify matrix profile representing scanner reaction to a given process.
 
 ## interpolated original (requires registered regular screen)
+![rendered-sample-sm-interpolated-original](https://github.com/user-attachments/assets/cdaf7338-eebb-427a-ba50-10b0185445d0)
+
 This mode renders image in original color but performs demosaicing based on the knowledge of the color screen. This is useful when it is desired to reproduce the photograph as it appears physically but the output device is not capable of reproducing faithfully the color pattern.
 
 Scanner profile can be applied.
 
 ## profiled original
 ## interpolated profiled original  (requires registered regular screen)
+![rendered-sample-sm-profiled-original](https://github.com/user-attachments/assets/8ee407f5-3b1c-4995-b8a0-5496a4267798)
+![rendered-sample-sm-interpolated-profiled-original](https://github.com/user-attachments/assets/9800c510-746c-4f18-ab6e-abd1e535014a)
+
+
 This output mode works same way as `original` and `interpolated original` however it makes use of the matrix profile specified by `profiled_red`, `profiled_green` and `profiled_blue` which can be used to translate scanner's RGB data to estimated separations of the original process. Solver is available to determine this profile based on known spots of the scan.
 
 ## interpolated diff  (requires registered regular screen)
+![rendered-sample-sm-interpolated-diff](https://github.com/user-attachments/assets/83db2d90-f284-4f5b-8f97-33367c72a748)
+
 Compares output of `interpolated profiled original` with the `interpolated` rendering.  One makes use of the color profile while other takes into account the spartial information about the color screen.  for quality scans, if the color screen is faded uniformly and if profiling is done correctly, the outputs should match.
 
 ## preview grid  (requires registered regular screen)
+![rendered-sample-sm-preview-grid](https://github.com/user-attachments/assets/ac9e6433-5375-41d7-9a5c-0f9d22615b76)
+
 Shows a grid representing placement of the screen. Useful for manual fine-tuning of the screen alignment.
 
 ## realistic  (requires registered regular screen)
@@ -148,6 +158,8 @@ Simulate digital screen on the top of the scan. This is faithful to the actual p
 digital form. Because scans are not sharp, realistic renderings are always somewhat desaturated and the regular pattern of the screen tends to interfere with digital processing
 
 ## interpolated  (requires registered regular screen)
+![rendered-sample-sm-interpolated](https://github.com/user-attachments/assets/250c776a-6bef-48a9-907c-042fe6c6eb85)
+
 Use demosaicing algoirthm to eliminate the color noise.
 
 ## predictive  (requires registered regular screen)
