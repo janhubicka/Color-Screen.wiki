@@ -39,7 +39,7 @@ Affine transformation of scan coordinates to screen coordinates
         projection_distance: 1.000000
         tilt: -1.96563e-05 -1.28303e-05
 
-Perspective transformation of the original: the distance of lens center from original (in pixels) and tilts in degrees. Distance can not be uniquely determined.
+Perspective transformation of the original: the distance of lens center from original (in pixels) and tilts in degrees. Distance can not be uniquely determined without knowledge of horisonal field of vision of the lens and thus default to 1 which makes degrees to be really small.
 
         lens_warp_rectilinear: 1 0.999598 0.000344201 -0.00301265 0.00307031 0 0 0.99995 0.587097
 
