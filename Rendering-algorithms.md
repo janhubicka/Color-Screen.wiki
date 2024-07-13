@@ -294,11 +294,23 @@ Spectra based on charts in the Dufaycolor manual. Those are clearly not realisti
 </P>
 
 ### dufaycolor_reseau_by_color_cinematography_xyY
-xyY specification of Dufaycolor manual in Cornwell-Clyne, Adrian (1951) Colour Cinematography. Third. Champman & Hall. Available at:https://archive.org/details/dli.ministry.11295.
+xyY specification of Dufaycolor reseau filter in Cornwell-Clyne, Adrian (1951) Colour Cinematography. Third. Champman & Hall. Available at:https://archive.org/details/dli.ministry.11295.
 
-Table is:
+Table is (in xyY):
  - red: 0.633, 0.365, 0.177, Dominating wavelength 601.7
  - green: 0.233, 0.647, 0.43, Dominating wavelength 549.6
  - blue: 0.140, 0.089, 0.037, Dominating wavelength 466.0
 
 We believe the table is faulty since the dominating values does not correspond to the xyY values specified. Also it makes the overall reseau filter to look green.
+
+### dufaycolor_reseau_by_color_cinematography_xyY
+Our attempt to correct the table (in xyY):
+ - red: 0.633, 0.365, 0.177
+ - green: 0.233, 0.647, 0.43
+ - blue: 0.164, 0.089, 0.087
+
+### dufaycolor_reseau_by_color_cinematography_wavelength
+Colors based on dominating wavelength data in the table discussed above
+
+### dufaycolor_reseau_by_color_cinematography_spectra
+Spectrum published in Cornwell-Clyne, Adrian (1951) Colour Cinematography. Third. Champman & Hall. Available at:https://archive.org/details/dli.ministry.11295.
