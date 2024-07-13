@@ -11,4 +11,4 @@ we would like to thank to:
  - **Ladislav Bezděk**, Martin Frouz, Národní památkový ústav: For work on the first publication
  - **Victor Gerasimov**: For scans of Paget plates from Bulgaria
  - **Gorgio Trumpy**: For sharing an expertise as well as data on dyes of Dufaycolor and autochorme
- - **Luisa Casella**: For useful discussion about permanence of Autochrome and the restoration of color dyes
+ - **Luisa Casella**: For very useful discussions about permanence of Autochrome and the restoration of color dyes
