@@ -41,9 +41,10 @@ New South Wales.
  - [World War I: France, Belgium, Palestine, 1917-1918 / Paget plates photographed by Frank Hurley](https://collection.sl.nsw.gov.au/record/9qoQ5OL1)
 
 # Frank Hurley's Paget plates from World War I (Australian War memorial)
+Approximately 300 photographs. No doubt this is one of most important collection of its kind.
 
  - [Catalog](https://www.awm.gov.au/advanced-search?query=paget+plate)
-Approximately 300 photographs. No doubt this is one of most important collection of its kind.
+
 
 # Finlay color negatives and transparencies by Oscar Jordan (the Franklin D. Roosevelt
 Presidential Library and the Herbert Hoover Presidential Library)
