@@ -62,6 +62,8 @@ Collection of approximately 320 lantern slides made by the Paget Colour process 
 Hardwick, depicting views in London, Hampstead and the Wye Valley listed at Science
 Museum Group catalogue. The collection contains also lecture notes and negatives.
 
+ - [Catalog entry](https://collection.sciencemuseumgroup.org.uk/objects/co8636343/lecture-notes-and-other-material-associated-with-lantern-slides-lecture-notes-auction-catalogue)
+
 # Private collection of Mark Jacobs
 Private collection of Mark Jacobs, while focused on Autochrome, contains examples of
 transparencies by Joly, Paget, Finlay, Dioptichrome and Dufay color screens.
