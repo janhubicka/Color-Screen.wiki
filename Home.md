@@ -18,10 +18,12 @@ Our tool can:
 ## Software packages
 
  - [[ColorScreenGUI|https://gitlab.mff.cuni.cz/kimroval/digital-coloring]]: Java based GUI
+   - [[Development snapshot built for Windows|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/Color-Screen-GUI-windows.zip]]
+   - [[Development snapshot built for MacOS (untested)|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/Color-Screen-GUI-macos.zip.zip]]
  - [[colorscreen|https://github.com/janhubicka/Color-Screen]]: Library, command line utility and a legacy GTK2 based GUI
    - [[Color-Screen version 1.0, release candidate 2|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/colorscreen-1.0rc2-src.tar.gz]] (source code)
-   - [[Color-Screen version 1.0, release candidate 2|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/colorscreen-1.0rc2-MacOS.tar.gz]] (MacOS binary, untested)
-   - [[Color-Screen version 1.0, release candidate 2|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/colorscreen-1.0rc2-win64.zip]] (Windows binary)
+   - [[Color-Screen version 1.0, release candidate 2|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/colorscreen-1.0rc2-macos.zip]] (MacOS binary, untested)
+   - [[Color-Screen version 1.0, release candidate 2|https://github.com/janhubicka/Color-Screen/releases/download/v1.0rc2/colorscreen-1.0rc2-windows.zip]] (Windows binary)
 ## Table of contents
  - [[Rendering Algorithms]]: Description of Color-Screen's rendering pipeline and main parameters
  - [[Supported Processes]]: List of supported processes
