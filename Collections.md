@@ -40,21 +40,32 @@ New South Wales.
 
  - [World War I: France, Belgium, Palestine, 1917-1918 / Paget plates photographed by Frank Hurley](https://collection.sl.nsw.gov.au/record/9qoQ5OL1)
 
-# Frank Hurley's Paget plates from World War I, 
+# Frank Hurley's Paget plates from World War I (Australian War memorial)
 
-# Finlay color negatives and transparencies by Oscar Jordan at the Franklin D. Roosevelt
-Presidential Library and the Herbert Hoover Presidential Library.
+ - [Catalog](https://www.awm.gov.au/advanced-search?query=paget+plate)
+Approximately 300 photographs. No doubt this is one of most important collection of its kind.
+
+# Finlay color negatives and transparencies by Oscar Jordan (the Franklin D. Roosevelt
+Presidential Library and the Herbert Hoover Presidential Library)
+
+We digitized several samples at the Franklind D. Roosevelt Presidential Library in 2022. The collection contains large quantity of Finlay color negatives of exception size, approximatley A4.
+
+ - [Blog](http://talhuman.blogspot.com/2012/09/at-risk-of-repeating-myself-common.html)
+
 # The National Geographic Society collection 
 This collection contains several Paget, Finlay and Dufaycolor
 transparencies. This collection was mass digitization at FADGI 4 standards by Digital
 Transitions / Pixel Acuity in 2022/2023.
+
 # Paget colour by Henden Wardwick (Science Museum Group catalogue)
 Collection of approximately 320 lantern slides made by the Paget Colour process by Henden
 Hardwick, depicting views in London, Hampstead and the Wye Valley listed at Science
 Museum Group catalogue. The collection contains also lecture notes and negatives.
+
 # Private collection of Mark Jacobs
 Private collection of Mark Jacobs, while focused on Autochrome, contains examples of
 transparencies by Joly, Paget, Finlay, Dioptichrome and Dufay color screens.
+
 # Oscar Jordan's Finlay color plates
 Collection of color photographs taken by Oscar Jordan at the Franklin D. Roosevelt
 Presidential Library and Museum. This collection contains probably hundreds of large
