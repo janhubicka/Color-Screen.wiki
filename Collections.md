@@ -48,7 +48,7 @@ Approximately 300 photographs. No doubt this is one of most important collection
 
 # Finlay color negatives and transparencies by Oscar Jordan (the Franklin D. Roosevelt Presidential Library and the Herbert Hoover Presidential Library)
 
-We digitized several samples at the Franklind D. Roosevelt Presidential Library in 2022. The collection contains large quantity of Finlay color negatives of exception size, approximatley A4.
+We digitized several samples at the Franklind D. Roosevelt Presidential Library in 2022. The collection contains large quantity of Finlay color negatives of exception size, 8x10in.
 
  - [Blog](http://talhuman.blogspot.com/2012/09/at-risk-of-repeating-myself-common.html)
 
@@ -67,8 +67,3 @@ Museum Group catalogue. The collection contains also lecture notes and negatives
 # Private collection of Mark Jacobs
 Private collection of Mark Jacobs, while focused on Autochrome, contains examples of
 transparencies by Joly, Paget, Finlay, Dioptichrome and Dufay color screens.
-
-# Oscar Jordan's Finlay color plates
-Collection of color photographs taken by Oscar Jordan at the Franklin D. Roosevelt
-Presidential Library and Museum. This collection contains probably hundreds of large
-format (8x10in) negatives and transparencies taken using Finlay color screens.
