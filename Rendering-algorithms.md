@@ -122,6 +122,8 @@ Center of every color patch is identified and the luminosity is given using the 
 The image can be rendered in mutiple ways
 
 ## original
+![rendered-sample-sm-original](https://github.com/user-attachments/assets/0fb8cb07-359e-4712-9ac6-85bfc73f688d)
+
 This mode passes data from the original scan to the output. It may correct geometrical errors and it can also turn original scan into HD data with scanner profile which can then be viewed in general image manipulation programs with HDR support. The output is either monochrome or color.  For color scans the monochrome output is eitehr the infrared channel (if available and enabled) or simulated infrared channel based on channel mixing.  Sharpenning is applied to monochrome data only.
 
 `scanner_red`, `scanner_green`, `scanner_blur` parameters can be used to specify matrix profile representing scanner reaction to a given process.
