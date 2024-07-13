@@ -3,6 +3,6 @@
 Here is a list of digitized color screen processes on which the Color-Screen processing can be applied
 
  - [Matson (G. Eric and Edith) Photograph Collection](https://www.loc.gov/pictures/collection/matpc/) at Library of congress contains scans of Finlay negatives which are available in high enough resolution to enable registration. These can be obtained by searching the database for [Finlay negative](https://www.loc.gov/pictures/search/?q=finlay%20negative&co=matpc). [Registration parameter](https://github.com/janhubicka/Color-Screen/tree/main/examples/amcolony) files for most of negatives are part of the Color-Screen source tree and examples can be rendered using `make examples`.
-<P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/881e5728-7760-47a8-8675-d000e7a79b8b"></P>
+<P ALIGN="center"><IMG WIDTH="80%" SRC="https://github.com/user-attachments/assets/881e5728-7760-47a8-8675-d000e7a79b8b"></P>
 
  - [small crop (9.4MB) of Dufaycolor scanned on 4000DPI including infrared data on Nikon Coolscan 9000ED](http://sechtl-vosecek.ucw.cz/Color-Screen-samples/sample-sm.tif) This sample used used in [[Rendering modes]] section with [this parameter file](http://sechtl-vosecek.ucw.cz/Color-Screen-samples/sample-sm.par) which is a result of auto-detection. It is a RAW scan with gamma 1.0 produced using [Vuescan](https://www.hamrick.com/) software. See also [[Digitization]] section.
