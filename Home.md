@@ -29,6 +29,7 @@ If you have a collection of early color photographs, or know of researchers or p
 ## News
 
  - 2024, July 14: Color-Screen 1.0 released
+ - 2024, July 8: Our talk proposal "Understanding colors of Dufaycolor" was accepted for [3rd Colour Photography and Film](https://www.gruppodelcolore.org/the-conference/?lang=en). See you in Amsterdam!
 
 ## Software packages
 
