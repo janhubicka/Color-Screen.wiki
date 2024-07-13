@@ -28,6 +28,8 @@ Our tool can:
    - [[Rendering modes]]: Possible ways of rendering final image
  - [[Supported Processes]]: List of supported processes
  - [[Collections]]: Known collections of additive color screen processes around the world
- - [[colorscreen]]: Using the command line utility
+ - [[Available scans of color screen processes]]: List of scans available in good enough resolution so Color-Screen can be applied to.
  - [[Digitization]]: Guidelines for digitizing additive color processes
+ - Color-Screen documentation
+   - [[colorscreen]]: Using the command line utility
  - [[Publications]]
