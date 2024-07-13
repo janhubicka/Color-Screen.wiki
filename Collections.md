@@ -20,5 +20,7 @@ Collection was digitized by the Library of Congress in a quality which allows di
 <IMG SRC="https://github.com/user-attachments/assets/7730982c-e26f-431a-a09a-41abb07d8eb1" WIDTH="60%"><BR>Original scan (not reconstructed) of Paget color plate
 </P>
 
+ - [Catalog](https://collection.sl.nsw.gov.au/search?search=Frank%20Hurley%201914%20Paget)
+
 # Frank Hurley's Paget plates from World War I
  - [World War I: France, Belgium, Palestine, 1917-1918 / Paget plates photographed by Frank Hurley](https://collection.sl.nsw.gov.au/record/9qoQ5OL1)
