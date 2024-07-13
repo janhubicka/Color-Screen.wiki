@@ -165,7 +165,7 @@ digital form. Because scans are not sharp, realistic renderings are always somew
 Use demosaicing algoirthm to eliminate the color noise.
 
 ## interpolated predictive  (requires registered regular screen)
-<P><IMG SRC="https://github.com/user-attachments/assets/0be9468a-0233-4d24-872c-02c272e26533" WIDTH="50%"></P>
+<P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/0be9468a-0233-4d24-872c-02c272e26533" WIDTH="50%"></P>
 Demosaic the image but try to preserve details smaller than one patch.
 
 ## combined  (requires registered regular screen)
