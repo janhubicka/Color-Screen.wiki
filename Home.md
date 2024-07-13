@@ -20,7 +20,7 @@ Our tool offers (by now quite powerful) set of features for restoring and enhanc
 
 Early color photography is a fascinating and often under-appreciated field.
 
-Collections of photographs captured using these early processes are rare and tend to be small. While individual collections might not warrant extensive digitization efforts on their own, together they represent a vast and irreplaceable historical record.
+[[Collections]] of photographs captured using these early processes are rare and tend to be small. While individual collections might not warrant extensive digitization efforts on their own, together they represent a vast and irreplaceable historical record.
 
 We are eager to connect with other researchers in this area to collaborate on digitizing, restoring, and sharing these collections. We believe our tools, developed over two years of active research, can be instrumental in bringing these forgotten photographs back to light.
 
