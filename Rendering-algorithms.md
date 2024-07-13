@@ -323,7 +323,8 @@ Colors based on dominating wavelength data in the table discussed above
 ### dufaycolor_reseau_by_color_cinematography_spectra
 
 <P ALIGN="center">
-<IMG SRC="https://github.com/user-attachments/assets/d44fe0be-3e0a-4a78-bc86-b94c304b8cfb" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/d44fe0be-3e0a-4a78-bc86-b94c304b8cfb" WIDTH="60%">
+<BR>
 Published chart
 <BR>
 <IMG SRC="https://github.com/user-attachments/assets/929e1a88-a546-4cf8-baa6-639989905d37" WIDTH="30%">
