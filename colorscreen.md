@@ -72,7 +72,7 @@ Points mapping scan coordinates (first pair of values representing x,y) to scree
 Mode parameters specifies one of [[Rendering modes]].
 
 
-### Rendering final image
+### Rendering restored and geometrically corrected image
 
         colorscreen render sample-sm.tif sample-sm.par --mode interpolated out.tif
 
