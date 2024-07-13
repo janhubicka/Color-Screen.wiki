@@ -46,8 +46,7 @@ Approximately 300 photographs. No doubt this is one of most important collection
  - [Catalog](https://www.awm.gov.au/advanced-search?query=paget+plate)
 
 
-# Finlay color negatives and transparencies by Oscar Jordan (the Franklin D. Roosevelt
-Presidential Library and the Herbert Hoover Presidential Library)
+# Finlay color negatives and transparencies by Oscar Jordan (the Franklin D. Roosevelt Presidential Library and the Herbert Hoover Presidential Library)
 
 We digitized several samples at the Franklind D. Roosevelt Presidential Library in 2022. The collection contains large quantity of Finlay color negatives of exception size, approximatley A4.
 
