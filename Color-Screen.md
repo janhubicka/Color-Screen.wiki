@@ -1,4 +1,3 @@
-# Color-Screen
 Color-Screen is a collection of tools for working with scans of additive screen processes of early color photography.
 
 <p align="center">
