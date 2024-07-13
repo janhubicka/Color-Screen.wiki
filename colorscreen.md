@@ -68,3 +68,9 @@ Auto-detected levels
 Points mapping scan coordinates (first pair of values representing x,y) to screen coordinates (second pair of values) and color of corresponding color path color (`green`). This can be later used to re-compute geometry parameters
 
 
+### Rendering final image
+
+        colorscreen render sample-sm.tif sample-sm.par --mode interpolated out.tif
+
+produces interpolated image into out.tif. The result is as follows:
+<IMG SRC="https://github.com/user-attachments/assets/ec2113ac-095a-473b-8a1f-bcaf1613e568" WIDTH="50%">
