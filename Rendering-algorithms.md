@@ -264,3 +264,12 @@ This is interpreted as xy values
  - red: 0.620, 0.315
  - green:  0.620, 0.315
  - blue: 0.182, 0.135
+
+### Wratten_25_58_47_xyz
+Those are colors of Wratten filters 25, 58 and 47 which were used as standard filters for three-color photography.  Based on MacAdam, D. L. Colorimetric specifications of Wratten light filters. Journal of the Optical Society of America 35, 10 (1945), 670–675.
+
+These are XYZ values
+
+ - red: 0.3038, 0.1425, 0.0001
+ - green: 0.0891, 0.2451, 0.0219
+ - blue: 0.0862, 0.0240, 0.4730
