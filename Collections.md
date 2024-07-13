@@ -63,7 +63,7 @@ We digitized several samples at the Franklind D. Roosevelt Presidential Library 
 
 # The National Geographic Society collection 
 This collection contains several Paget, Finlay and Dufaycolor
-transparencies. This collection was mass digitization at FADGI 4 standards by Digital
+transparencies. This collection was mass digitized at FADGI 4 standards by Digital
 Transitions / Pixel Acuity in 2022/2023.
 
 # Paget colour by Henden Wardwick (Science Museum Group catalogue)
