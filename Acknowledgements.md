@@ -14,6 +14,7 @@ we would like to thank to:
  - **Lynn Brooks**, **Micah Messenheimer**, **Phil Mitchell**, **Helena Zinkham**, **Thomas Rieger**, Library of Congress: For kind collaboration on color reconstructions of the American Colony
  - **Alain Schiebli**: For discussions on digitizing autochromes back in 2007
  - **Ladislav Bezděk**, **Martin Frouz**, Národní památkový ústav: For work on the first publication in book Živý Film (Czech language only)
+ - **Steve Greene**: For discussions on Oscar Jordan
  - **Victor Gerasimov**: For scans of Paget plates from Bulgaria
  - **High Tift**, **Dan Smith**: For discussions of their collections of early color photography and sharing their expertise in the area
  - **Alan Griffiths**: For his work on [Luminous-lint](https://www.luminous-lint.com/app/home/) and other efforts to get people in this area connected.
