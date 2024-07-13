@@ -277,4 +277,10 @@ These are XYZ values
 ### Wratten_25_58_47_spectra
 Colors based on spectrum of Wratten filters as published by Kodak "Wratten light color filters, 1945 edition.". Those are tables XYZ values above are based on. Advantage of having full spectrum is that colors can be viewed with different backlights.
 
-<P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/d5f1e327-2aa3-40c1-92ab-2b756514313d" WIDTH="50%"></P>
+<P ALIGN="center">
+<IMG SRC="https://github.com/user-attachments/assets/d5f1e327-2aa3-40c1-92ab-2b756514313d" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/22ff2e1e-b323-440a-9aa1-34228e452df7" WIDTH="30%">
+<IMG SRC="https://github.com/user-attachments/assets/6e70ccdd-8938-4b1e-b39f-59bcf5eca83b" WIDTH="30%">
+</P>
+
+Data can be exported using `colorscreen lab save-dyes wratten-red.dat wratten-blue.dat wratten-green.dat wratten_25_58_47_kodak_1945`.
