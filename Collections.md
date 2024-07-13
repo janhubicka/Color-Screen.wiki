@@ -24,7 +24,7 @@ transparencies. Most photographs were taken in Africa in 1936. Earliest (taken i
 are dated 1934 and latest (taken in the archaeological site of Petra) are dated 1946.
 Collection was digitized by the Library of Congress in a quality which allows digital color reconstruction. 
 <P align="center">
-<IMG SRC="https://github.com/user-attachments/assets/e82d93c9-f1cc-4c65-b430-51fb6c9dd317" WIDTH="60%"><BR>Reconstructed image from Finlay color negative. [chttps://digitalcollections.amnh.org/CS.aspx?VP3=DamView&VBID=2URMLBIQ8I4&SMLS=1&RW=1440&RH=798&FR_=1&W=1876&H=926#/DamView&VBID=2URMLBU7Y34P&PN=1&WS=SearchResults
+<IMG SRC="https://github.com/user-attachments/assets/e82d93c9-f1cc-4c65-b430-51fb6c9dd317" WIDTH="60%"><BR>Reconstructed image from Finlay color negative.
 </P>
 
  - [[Collection home page|https://www.loc.gov/collections/american-colony-in-jerusalem/about-this-collection/]]
