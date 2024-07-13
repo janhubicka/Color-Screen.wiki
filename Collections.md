@@ -66,6 +66,8 @@ This collection contains several Paget, Finlay and Dufaycolor
 transparencies. This collection was mass digitized at FADGI 4 standards by Digital
 Transitions / Pixel Acuity in 2022/2023.
 
+ - [Catalog](https://primo.ngs.org/discovery/search?vid=01NGS_INST:ARCHIVES)
+
 # Paget colour by Henden Wardwick (Science Museum Group catalogue)
 Collection of approximately 320 lantern slides made by the Paget Colour process by Henden
 Hardwick, depicting views in London, Hampstead and the Wye Valley listed at Science
