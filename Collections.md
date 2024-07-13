@@ -1,13 +1,18 @@
 Collections of color photographs taken using additive color screen processes (with an exception of collections of autochromes) are quite hard to find. we plan to maintain a list of such collections. If you know of additional ones, please write to Jan Hubicka <honza.hubicka@gmail.com>.
-# Yvette Borup's Paget plates from the first Asiatic Zoological Expedition 1916-1917
+# Yvette Borup's Paget plates from the first Asiatic Zoological Expedition 1916-1917 (National Museum of Natural History)
+130 Paget plate negatives by Yvette Borup Andrews taken during the first Asiatic Zoological
+Expedition 1916–1917 in collection the American Museum of Natural History. Collection is digitized.
 <P ALIGN=center><IMG SRC="https://github.com/user-attachments/assets/10da3bff-7848-4263-91b4-fe539f0a60b0" WIDTH="80%"><BR>Reconstructed image from Paget color negative</P>
 
  - [[Blog|https://www.amnh.org/research/research-library/library-news/paget-plate]]
  - [[Catalog|https://digitalcollections.amnh.org/CS.aspx?VP3=DamView&VBID=2URMLBIQ8I4&SMLS=1&RW=1440&RH=798]]
 
-# Matson (G. Eric and Edith) Photograph Collection
+# Matson (G. Eric and Edith) Photograph Collection (Library of Congress)
 
-Approximately 180 Finlay color negatives. Most photographs were taken during the trip to source of Nille in 1936. However there are also later photographs from Petra and Betlehem.
+Matson (G. Eric and Edith) Photograph Collection (the American Colony collection) at the
+Library of Congress. This collection contains 179 Finlay color negatives and 3 color
+transparencies. Most photographs were taken in Africa in 1936. Earliest (taken in Betlehem)
+are dated 1934 and latest (taken in the archaeological site of Petra) are dated 1946.
 Collection was digitized by the Library of Congress in a quality which allows digital color reconstruction. 
 <P align="center">
 <IMG SRC="https://github.com/user-attachments/assets/e82d93c9-f1cc-4c65-b430-51fb6c9dd317" WIDTH="60%"><BR>Reconstructed image from Finlay color negative
@@ -16,12 +21,41 @@ Collection was digitized by the Library of Congress in a quality which allows di
  - [[Collection home page|https://www.loc.gov/collections/american-colony-in-jerusalem/about-this-collection/]]
  - [[Catalog|https://www.loc.gov/pictures/search/?q=finlay%20color&co=matpc]]
 
-# Frank Hurley's Paget plates from Shackelton's expedition (British Imperial Trans-Antarctic Expedition, 1914-1917)
+# Frank Hurley's Paget plates from Shackelton's expedition (British Imperial Trans-Antarctic Expedition, 1914-1917, [State Library of New South Wales](https://www.sl.nsw.gov.au/)
 <P align="center">
 <IMG SRC="https://github.com/user-attachments/assets/7730982c-e26f-431a-a09a-41abb07d8eb1" WIDTH="60%"><BR>Original scan (not reconstructed) of Paget color plate
 </P>
 
  - [Catalog](https://collection.sl.nsw.gov.au/search?search=Frank%20Hurley%201914%20Paget)
 
-# Frank Hurley's Paget plates from World War I
+# Frank Hurley's Paget plates from World War I, [State Library of New South Wales](https://www.sl.nsw.gov.au/)
+Paget plates (positives with viewing screens attached) by Frank Hurley from the British
+Imperial Trans-Antarctic Expedition, 1914–1917, 32 photographs and ca. 30 Paget plates
+(also positives) by Frank Hurley taken during WW1 in the collection of the State Library of
+New South Wales.
+
+<P align="center">
+<IMG SRC="https://github.com/user-attachments/assets/e5f58e7c-f857-45f9-a25e-c8d89ef40868" WIDTH="60%"><BR>Original scan (not reconstructed) of Paget color plate
+</P>
+
  - [World War I: France, Belgium, Palestine, 1917-1918 / Paget plates photographed by Frank Hurley](https://collection.sl.nsw.gov.au/record/9qoQ5OL1)
+
+# Frank Hurley's Paget plates from World War I, 
+
+# Finlay color negatives and transparencies by Oscar Jordan at the Franklin D. Roosevelt
+Presidential Library and the Herbert Hoover Presidential Library.
+# The National Geographic Society collection 
+This collection contains several Paget, Finlay and Dufaycolor
+transparencies. This collection was mass digitization at FADGI 4 standards by Digital
+Transitions / Pixel Acuity in 2022/2023.
+# Paget colour by Henden Wardwick (Science Museum Group catalogue)
+Collection of approximately 320 lantern slides made by the Paget Colour process by Henden
+Hardwick, depicting views in London, Hampstead and the Wye Valley listed at Science
+Museum Group catalogue. The collection contains also lecture notes and negatives.
+# Private collection of Mark Jacobs
+Private collection of Mark Jacobs, while focused on Autochrome, contains examples of
+transparencies by Joly, Paget, Finlay, Dioptichrome and Dufay color screens.
+# Oscar Jordan's Finlay color plates
+Collection of color photographs taken by Oscar Jordan at the Franklin D. Roosevelt
+Presidential Library and Museum. This collection contains probably hundreds of large
+format (8x10in) negatives and transparencies taken using Finlay color screens.
