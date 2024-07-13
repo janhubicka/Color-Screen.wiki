@@ -3,6 +3,14 @@ Result of some rendering modes (such as interpolated) is an RGB image in the col
 
 Color models are either bases on XYZ (or xy or xyY) values of the primaries or they use spectra measurement. If spectra is available, then it is possible to accurately simulate different types of backlight. Early color photographs were usually viewed with daylight or projected using Tungsten light.
 
+Color models specify different intensities of red, green and blue filters. For additive color screen process to work well, the color screen needed to be reasonably close to neutral gray. Because the published data does not always match the proportions of color patches in the filter, it is possible to correct the white balance using `dye_balance` parameter. It can be one of:
+ - `none`: No color balancing is performed.  This is useful especially when displaying aged dyes where color cast is expected.
+ - `brigness`: Only adjust overall brigness to compensate for light captured by the screen.
+ - `bradford`: Use Bradford adapatation which is a model simulating human's eye capacity to adapt to different colors of light.  This assumes that the color screen white balance is realistic and observer is seeing it in a projection or diascope.
+ - `neutral`: Adjust intensity of individual filters to obtain neutral color. This assumes that there is mismatch between patch sizes and intensities of dyes, which is a common case.
+ - `whitepoint`: Scale XYZ values to correct whitepoint. This is imprecise equivalent of Bradford correction.
+
+
 For Dufaycolor there is also mode which attempts to restore original colors of the screen based on simulated reaction of the film using given set of dyes in the color screen filter.
 Spectra can be exported using `colorscreen` utility. For example 
 
