@@ -8,7 +8,9 @@ Flowers, Paget lantern slide 8x8cm, ca 1921 (left) and digital color reconstruct
 </p>
 
 ## What is an additive color screen process?
-Additive color screen processes used panchromatic negative which was exposed through a color screen filter pretty much same was as today CCD and CMOS chips use Bayer filter. The negative was then copied to (black and white) transparency which yield to color picture when viewed through the viewing screen filter. 
+Additive _color screen processes_ used panchromatic negatives exposed through a _color screen_ filter similar to the Bayer filter color pattern of today's CCD and CMOS camera sensors. The negative was then copied to (black and white) transparency which yielded a color picture when viewed through the viewing screen filter. While any given point in the image would appear as only one of three colors, the dithering of these colors would (with varying levels of success depending on the specific process) seem to mix to the eye giving a smooth appearance of a full color palette. These were some of the earliest ways photographers and cinemaphotographers created color imagery, and so many of the earliest (and in some cases only) color images of a given person, place, or event were captured using additive color screen processes. 
+The technical nature of these processes present unique challenges to capture, preservation, restoration and presentation.
+Note that while some of these processes were used in both still photography and cinema the focus of this toolset is still images 
 
 ## What we aim for?
 Our tool offers (by now quite powerful) set of features for digitally restoring and enhancing early color photographs:
