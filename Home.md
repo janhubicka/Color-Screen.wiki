@@ -8,7 +8,9 @@ Flowers, Paget lantern slide 8x8cm, ca 1921 (left) and digital color reconstruct
 </p>
 
 ## What is an additive color screen process?
-Additive _color screen processes_ used panchromatic negatives exposed through a _color screen_ filter similar to the Bayer filter color pattern of today's CCD and CMOS camera sensors. The negative was then copied to (black and white) transparency which yielded a color picture when viewed through the viewing screen filter. While any given point in the image would appear as only one of three colors, the dithering of these colors would (with varying levels of success depending on the specific process) seem to mix to the eye giving a smooth appearance of a full color palette. These were some of the earliest ways photographers and cinemaphotographers created color imagery, and so many of the earliest (and in some cases only) color images of a given person, place, or event were captured using additive color screen processes. 
+<P ALIGN="center"><IMG SRC="https://github.com/user-attachments/assets/09499e55-93da-41c1-9bd2-53f3d040ac3c"></P>
+
+**Additive color screen processes** used panchromatic negatives exposed through a **color screen** filter similar to the Bayer filter color pattern of today's CCD and CMOS camera sensors. The negative was then copied to (black and white) transparency which yielded a color picture when viewed through the viewing screen filter. While any given point in the image would appear as only one of three colors, the dithering of these colors would (with varying levels of success depending on the specific process) seem to mix to the eye giving a smooth appearance of a full color palette. These were some of the earliest ways photographers and cinemaphotographers created color imagery, and so many of the earliest (and in some cases only) color images of a given person, place, or event were captured using additive color screen processes. 
 The technical nature of these processes present unique challenges to capture, preservation, restoration and presentation.
 Note that while some of these processes were used in both still photography and cinema the focus of this toolset is still images 
 
