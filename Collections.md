@@ -67,7 +67,7 @@ transparencies. This collection was mass digitized at FADGI 4 standards by Digit
 Transitions / Pixel Acuity in 2022/2023.
 
  - [Catalog](https://primo.ngs.org/discovery/search?vid=01NGS_INST:ARCHIVES)
- - Video; Sara Manco & Julie McVey - [Managing the Chaos: National Geographic Society’s Special Collections Team’s Grant Project](https://vimeo.com/884430456/e67df6982a). [2023 DT Roundtable](https://heritage-digitaltransitions.com/roundtable-2023-speaker-presentations/).
+ - Sara Manco & Julie McVey - [Managing the Chaos: National Geographic Society’s Special Collections Team’s Grant Project](https://vimeo.com/884430456/e67df6982a). Recorded presentation from [2023 DT Roundtable](https://heritage-digitaltransitions.com/roundtable-2023-speaker-presentations/).
 
 # Paget colour by Henden Wardwick (Science Museum Group catalogue)
 Collection of approximately 320 lantern slides made by the Paget Colour process by Henden
