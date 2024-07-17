@@ -82,6 +82,6 @@ transparencies by Joly, Paget, Finlay, Dioptichrome and Dufay color screens.
 
  - [2013 exhibition](https://sechtl-vosecek.ucw.cz/en/mark_jacobs_autochrome/mark_jacobs.html)
 
-# Private collection of High Tift
+# Private collection of Hugh Tift
 
 # Private collection of Dan Smith
