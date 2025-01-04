@@ -17,3 +17,22 @@ To generate Delta E info we used scripts:
 [docmp.sh.txt](https://github.com/user-attachments/files/18307121/docmp.sh.txt),
 [docmp2.sh.txt](https://github.com/user-attachments/files/18307123/docmp2.sh.txt), and
 [docmp3.sh.txt](https://github.com/user-attachments/files/18307124/docmp3.sh.txt)
+
+Spectral plots are produced using 
+[spectra-gnuplot.p.txt](https://github.com/user-attachments/files/18307150/spectra-gnuplot.p.txt)
+using data 
+[red1.txt](https://github.com/user-attachments/files/18307152/red1.txt),
+[green1.txt](https://github.com/user-attachments/files/18307155/green1.txt),
+[blue1.txt](https://github.com/user-attachments/files/18307156/blue1.txt)
+;
+[red2.txt](https://github.com/user-attachments/files/18307157/red2.txt),
+[green2.txt](https://github.com/user-attachments/files/18307162/green2.txt),
+[blue2.txt](https://github.com/user-attachments/files/18307163/blue2.txt)
+;
+[red3.txt](https://github.com/user-attachments/files/18307164/red3.txt),
+[green3.txt](https://github.com/user-attachments/files/18307165/green3.txt),
+[blue3.txt](https://github.com/user-attachments/files/18307169/blue3.txt)
+;
+[red4.txt](https://github.com/user-attachments/files/18307174/red4.txt),
+[green4.txt](https://github.com/user-attachments/files/18307175/green4.txt),
+[blue4.txt](https://github.com/user-attachments/files/18307176/blue4.txt)
