@@ -7,7 +7,7 @@ Configuration files for the two test scans are
  - [template-d1.par.gz](https://github.com/user-attachments/files/18307059/template-d1.par.gz)
    (in paper second test image)
 
-These are normal parameter files with 'dye_balance' and 'color_model' removed which is supplied by generating scripts.
+These are normal parameter files with `dye_balance` and `color_model` removed which is supplied by generating scripts.
 
 To produce sample renders we used script [dorender.sh](https://github.com/user-attachments/files/18307080/dorender.sh.txt).
  - Fig. 4 is generated using 'sh dorender.sh template-d2.par dufay3-0002.tif brightness fig4'
