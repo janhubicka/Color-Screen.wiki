@@ -12,3 +12,8 @@ These are normal parameter files with 'dye_balance' and 'color_model' removed wh
 To produce sample renders we used script [dorender.sh](https://github.com/user-attachments/files/18307080/dorender.sh.txt).
  - Fig. 4 is generated using 'sh dorender.sh template-d2.par dufay3-0002.tif brightness fig4'
  - Fig. 5 is generated using 'sh dorender.sh template-d2.par dufay3-0002.tif neutral fig5'
+
+To generate Delta E info we used scripts:
+[docmp.sh.txt](https://github.com/user-attachments/files/18307121/docmp.sh.txt)
+[docmp2.sh.txt](https://github.com/user-attachments/files/18307123/docmp2.sh.txt)
+[docmp3.sh.txt](https://github.com/user-attachments/files/18307124/docmp3.sh.txt)
