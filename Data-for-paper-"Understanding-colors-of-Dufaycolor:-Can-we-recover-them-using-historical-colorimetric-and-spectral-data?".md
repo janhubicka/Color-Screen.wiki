@@ -10,10 +10,10 @@ Configuration files for the two test scans are
 These are normal parameter files with `dye_balance` and `color_model` removed which is supplied by generating scripts.
 
 To produce sample renders we used script [dorender.sh](https://github.com/user-attachments/files/18307080/dorender.sh.txt).
- - Fig. 4 is generated using 'sh dorender.sh template-d2.par dufay3-0002.tif brightness fig4'
- - Fig. 5 is generated using 'sh dorender.sh template-d2.par dufay3-0002.tif neutral fig5'
+ - Fig. 4 is generated using `sh dorender.sh template-d2.par dufay3-0002.tif brightness fig4`
+ - Fig. 5 is generated using `sh dorender.sh template-d2.par dufay3-0002.tif neutral fig5`
 
 To generate Delta E info we used scripts:
-[docmp.sh.txt](https://github.com/user-attachments/files/18307121/docmp.sh.txt)
-[docmp2.sh.txt](https://github.com/user-attachments/files/18307123/docmp2.sh.txt)
+[docmp.sh.txt](https://github.com/user-attachments/files/18307121/docmp.sh.txt),
+[docmp2.sh.txt](https://github.com/user-attachments/files/18307123/docmp2.sh.txt), and
 [docmp3.sh.txt](https://github.com/user-attachments/files/18307124/docmp3.sh.txt)
