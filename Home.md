@@ -39,6 +39,7 @@ We are happy to focus on (sometimes surprising) problems that arise while digiti
 
 ## News
 
+ - 2025, January 5: New manuscript "Understanding colors of Dufaycolor: Can we recover them using historical colorimetric and spectral data?" was added to [[Publications]]
  - 2024, September 9: Linda Kimrová's bachelor thesis [Digital processing of early colour photography](https://dspace.cuni.cz/discover?scope=%2F&query=Kimrov%C3%A1&submit=) was defended
  - 2024, July 14: Color-Screen 1.0 released
  - 2024, July 8: Our talk proposal "Understanding colors of Dufaycolor" was accepted for [3rd Colour Photography and Film](https://www.gruppodelcolore.org/the-conference/?lang=en). See you in Amsterdam!
