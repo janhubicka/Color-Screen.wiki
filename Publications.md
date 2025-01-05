@@ -2,3 +2,5 @@
  - Geoffrey Barker, Jan Hubička, Mark Jacobs, Linda Kimrová, Kendra Meyer, Doug Peterson: [Finlay, Thames, Dufay, and Paget color screen process collections: Using digital registration of viewing screens to reveal original color](https://arxiv.org/pdf/2211.16076), 2nd Edition of the Conference “Colour Photography and Film: analysis, preservation, and conservation of analogue and digital materials” 2022  
  - Jan Hubička, Linda Kimrová, Kensi Klaeser, Sara Manco, Doug Peterson. [Digital analysis of early color photographs taken using regular color screen processes](https://arxiv.org/pdf/2309.09631), Color and Colorimetry Multidisciplinary Contributions 17 (2023), 241-248
  - Linda Kimrová. [Digital processing of early colour photography](https://dspace.cuni.cz/discover?scope=%2F&query=Kimrov%C3%A1&submit=), Bachelor thesis, defended 2024.
+ - Jan Hubička, Linda Kimrová,  Melichar Konečný: 
+[Understanding colors of Dufaycolor: Can we recover them using historical colorimetric and spectral data?](https://github.com/user-attachments/files/18311343/paper-color-photography-and-film-3-2024-v4.pdf)
