@@ -18,7 +18,7 @@ To generate Delta E info we used scripts:
 [docmp2.sh.txt](https://github.com/user-attachments/files/18307123/docmp2.sh.txt), and
 [docmp3.sh.txt](https://github.com/user-attachments/files/18307124/docmp3.sh.txt)
 
-Spectral plots are produced using 
+Spectral transmission curves are produced using 
 [spectra-gnuplot.p.txt](https://github.com/user-attachments/files/18307150/spectra-gnuplot.p.txt)
 Actual spectral data was saved using `colorscreen lab save-dyes` command which outputs dyes built into colorscreen package:
  - Cornwell-Clyne: [red1.txt](https://github.com/user-attachments/files/18307152/red1.txt), [green1.txt](https://github.com/user-attachments/files/18307155/green1.txt), [blue1.txt](https://github.com/user-attachments/files/18307156/blue1.txt);
