@@ -39,6 +39,7 @@ We are happy to focus on (sometimes surprising) problems that arise while digiti
 
 ## News
 
+ - 2025, May 21: New `colorscreen has-regular-screen` command was used to identify [461 Finlay colour photographs in the American colony collection](https://www.ucw.cz/~hubicka/amcolony-2025-search-results/). See [presentation](https://docs.google.com/presentation/d/1ejuBuEWPfx5JSuFPLKdVcoOj_to0r0u0E0tT3BcpfjI/edit?usp=sharing).
  - 2025, January 5: New manuscript "Understanding colors of Dufaycolor: Can we recover them using historical colorimetric and spectral data?" was added to [[Publications]]
  - 2024, September 9: Linda Kimrová's bachelor thesis [Digital processing of early colour photography](https://dspace.cuni.cz/discover?scope=%2F&query=Kimrov%C3%A1&submit=) was defended
  - 2024, July 14: Color-Screen 1.0 released
