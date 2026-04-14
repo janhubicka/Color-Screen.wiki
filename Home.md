@@ -40,6 +40,9 @@ We are happy to focus on (sometimes surprising) problems that arise while digiti
 
 ## News
 
+ - 2026, December: A demo build of Color-Screen 2.0 pre-alpha is available on [Dropbox](https://www.dropbox.com/scl/fo/h2cr9rm0tez9tdb1pejf8/ABmX2U6sQpFYqBlMC33JlpE?rlkey=86qmysemom5qa6xb77f8h13mc&st=276exuxl&dl=0). Directory includes Windows and MacOS binaries as well as sample data sets.
+ - 2026, January: We started an AI coding experiment replacing Java GUI by new implementation in C++
+ - 2025, December: State Library of New South Wales digitized Paget colour plates by Frank Hurley using PhaseOne Infrared camera. This prompted work on new version of colorscreen
  - 2025, May 21: New `colorscreen has-regular-screen` command was used to identify [461 Finlay colour photographs in the American colony collection](https://www.ucw.cz/~hubicka/amcolony-2025-search-results/). See [presentation](https://docs.google.com/presentation/d/1ejuBuEWPfx5JSuFPLKdVcoOj_to0r0u0E0tT3BcpfjI/edit?usp=sharing).
  - 2025, January 5: New manuscript "Understanding colors of Dufaycolor: Can we recover them using historical colorimetric and spectral data?" was added to [[Publications]]
  - 2024, September 9: Linda Kimrová's bachelor thesis [Digital processing of early colour photography](https://dspace.cuni.cz/discover?scope=%2F&query=Kimrov%C3%A1&submit=) was defended
